@@ -2,11 +2,11 @@ import original from './original-content.json';
 
 export const company = { name: 'Blacksand Plc', founded: '1952', headquarters: 'Abuja, Nigeria', email: 'info@blacksand.com', phone: '+234 9 461 5000' };
 export const navigation = [
-  { label: 'Company', path: '/company', description: 'Nigerian roots. A global outlook.', children: [ ['Overview', '/company'], ['Leadership', '/company/leadership'], ['Governance', '/company/governance'], ['Our history', '/company/history'], ['Global presence', '/company/global-presence'] ] },
-  { label: 'Businesses', path: '/businesses', description: 'Connected across the energy value chain.', children: [ ['Our businesses', '/businesses'], ['Upstream', '/businesses/upstream'], ['Downstream & refining', '/businesses/downstream'], ['Gas & power', '/businesses/gas-power'], ['Trading & supply', '/businesses/trading'] ] },
-  { label: 'Sustainability', path: '/sustainability', description: 'Responsibility in every decision.', children: [ ['Our approach', '/sustainability'], ['Climate & environment', '/sustainability/climate'], ['People & communities', '/sustainability/communities'], ['Safety & wellbeing', '/sustainability/safety'] ] },
-  { label: 'Investors', path: '/investors', description: 'A long-term perspective on value.', children: [ ['Investor overview', '/investors'], ['Financial performance', '/investors/financials'], ['Reports & resources', '/investors/reports'], ['Investor enquiries', '/contact?topic=investors'] ] },
-  { label: 'Perspectives', path: '/perspectives', description: 'A closer look at the energy that connects us.', children: [ ['All perspectives', '/perspectives'], ['Energy & infrastructure', '/perspectives?category=Energy'], ['Responsibility', '/perspectives?category=Responsibility'], ['Our story', '/perspectives?category=Company'] ] },
+  { label: 'Company', path: '/company', description: 'Our heritage, governance, leadership, and global operating footprint.', children: [ ['Overview', '/company'], ['Leadership', '/company/leadership'], ['Governance', '/company/governance'], ['Our history', '/company/history'], ['Global presence', '/company/global-presence'] ] },
+  { label: 'Businesses', path: '/businesses', description: 'An integrated value chain across upstream, refining, LNG, and global trading.', children: [ ['Our businesses', '/businesses'], ['Upstream', '/businesses/upstream'], ['Downstream & refining', '/businesses/downstream'], ['Gas & power', '/businesses/gas-power'], ['Trading & supply', '/businesses/trading'] ] },
+  { label: 'Sustainability', path: '/sustainability', description: 'Process safety, emissions discipline, environmental stewardship, and host communities.', children: [ ['Our approach', '/sustainability'], ['Climate & environment', '/sustainability/climate'], ['People & communities', '/sustainability/communities'], ['Safety & wellbeing', '/sustainability/safety'] ] },
+  { label: 'Investors', path: '/investors', description: 'Financial results, capital discipline, regulatory disclosures, and governance.', children: [ ['Investor overview', '/investors'], ['Financial performance', '/investors/financials'], ['Reports & resources', '/investors/reports'], ['Investor enquiries', '/contact?topic=investors'] ] },
+  { label: 'Perspectives', path: '/perspectives', description: 'Briefings on energy security, integrated operations, responsibility, and heritage.', children: [ ['All perspectives', '/perspectives'], ['Energy & infrastructure', '/perspectives?category=Energy'], ['Responsibility', '/perspectives?category=Responsibility'], ['Our story', '/perspectives?category=Company'] ] },
 ] as const;
 
 export const photos = {
@@ -29,70 +29,232 @@ export type PhotoKey = keyof typeof photos;
 export const imageUrl = (key: PhotoKey, width = 1920) => photos[key].local ? `/media/${photos[key].local}-${width<=640?640:width<=1200?1200:1920}.jpg` : `https://images.unsplash.com/${photos[key].id}?auto=format&fit=crop&w=${width}&q=85`;
 
 export const facts = [
-  { value: '1952', label: 'Where our story began' },
-  { value: '4', label: 'Connected business divisions' },
-  { value: '15+', label: 'Countries in our portfolio' },
-  { value: '685k', label: 'boe/d production capacity¹' },
+  { value: '1952', label: 'Year established in Kano' },
+  { value: '4', label: 'Integrated operating companies' },
+  { value: '15+', label: 'Countries across our portfolio' },
+  { value: '685k', label: 'boe/d upstream production capacity' },
 ];
-export const financials = [ { label: 'Revenue', value: '$58.4bn', raw: 58.4 }, { label: 'EBITDA', value: '$14.5bn', raw: 14.5 }, { label: 'Net income', value: '$6.5bn', raw: 6.5 }, { label: 'Total assets', value: '$128.7bn', raw: 128.7 } ];
+// Illustrative figures for the fictional FY2026 reporting period.
+export const financialYear = 2026;
+export const nairaPerUsd = 1500;
+const nairaFormat = new Intl.NumberFormat('en-NG', { maximumFractionDigits: 2 });
+const dollarFormat = new Intl.NumberFormat('en-US', { maximumFractionDigits: 1 });
+export const financials = [
+  { label: 'Revenue', usdBillions: 58.4 },
+  { label: 'EBITDA', usdBillions: 14.5 },
+  { label: 'Net income', usdBillions: 6.5 },
+  { label: 'Total assets', usdBillions: 128.7 },
+].map(item => {
+  const nairaTrillions = item.usdBillions * nairaPerUsd / 1000;
+  return {
+    ...item,
+    nairaTrillions,
+    nairaValue: '₦' + nairaFormat.format(nairaTrillions) + 'tn',
+    usdValue: 'US$' + dollarFormat.format(item.usdBillions) + 'bn',
+  };
+});
 export const businesses: { slug: string; number: string; name: string; short: string; description: string; photo: PhotoKey; metric: string; metricLabel: string; assets: {name: string; location: string; detail: string}[]; paragraphs: string[] }[] = [
-  { slug: 'upstream', number: '01', name: 'Blacksand Exploration and Production Company Ltd (BEPCO)', short: 'Exploration & production', description: 'Developing the resources that support energy security, with a portfolio spanning established African basins and the Middle East.', photo: 'offshore', metric: '685,000', metricLabel: 'boe/d portfolio production', assets: [ {name:'Niger Delta fields',location:'Nigeria',detail:'195,000 boe/d'}, {name:'Angola offshore blocks',location:'Angola',detail:'210,000 boe/d'}, {name:'Western Desert fields',location:'Egypt',detail:'155,000 boe/d'}, {name:'Gas condensate joint venture',location:'Oman',detail:'80,000 boe/d'}, {name:'Jubilee field interest',location:'Ghana',detail:'45,000 boe/d'} ], paragraphs: ['Our upstream business connects exploration, development and production across a geographically diversified portfolio. The focus is on disciplined investment, operational reliability and responsible resource development.', 'From the Niger Delta to offshore Angola, local expertise works alongside engineering capability to support the long-term performance of our assets.'] },
-  { slug: 'downstream', number: '02', name: 'Blacksand Refining & Petrochemicals', short: 'From resource to everyday value', description: 'Transforming resources into fuels and petrochemicals through an integrated refining, distribution and retail network.', photo: 'refinery', metric: '655,000', metricLabel: 'barrels per day refining capacity', assets: [ {name:'Blacksand Petrochemical Complex',location:'Port Harcourt, Nigeria',detail:'350,000 bpd'}, {name:'Blacksand Fujairah Refining',location:'Fujairah, UAE',detail:'200,000 bpd'}, {name:'Maghreb Petro-Refining',location:'Morocco',detail:'105,000 bpd'} ], paragraphs: ['Refining and petrochemicals are an essential link between the resources we produce and the products people use. Our downstream portfolio combines processing capacity with distribution and retail access.', 'Our facilities in Nigeria, the UAE and Morocco connect regional demand with an international supply network. Reliability, product quality and process safety guide the way we operate.'] },
-  { slug: 'gas-power', number: '03', name: 'Blacksand LNG Ltd.', short: 'Connecting energy to opportunity', description: 'Building the gas infrastructure, LNG capabilities and power connections that serve industries and growing communities.', photo: 'lng', metric: '6.4', metricLabel: 'million tonnes annual LNG capacity', assets: [ {name:'Okoloba LNG export terminal',location:'Nigeria',detail:'6.4 MTPA'}, {name:'WestGas infrastructure',location:'Ghana',detail:'Regional gas distribution'} ], paragraphs: ['Gas connects resource development with industrial demand, electricity generation and international energy markets. Our business brings together LNG export infrastructure and regional distribution.', 'We approach gas as part of a broader energy portfolio. Its role in the transition depends on responsible operations, methane management and the needs of the markets we serve.'] },
-  { slug: 'trading', number: '04', name: 'Blacksand Global Trading FZE', short: 'Moving energy. Connecting markets.', description: 'Connecting production, shipping and international markets through an integrated trading and logistics platform.', photo: 'shipping', metric: '18', metricLabel: 'vessels in the project fleet portfolio', assets: [ {name:'Blacksand Global Trading',location:'Dubai, UAE',detail:'Trading and supply'}, {name:'Finance & commercial office',location:'London, UK',detail:'International market connections'}, {name:'Marine logistics network',location:'International',detail:'Shipping and product distribution'} ], paragraphs: ['Our trading and supply business connects the energy value chain, balancing supply, logistics and customer demand across markets.', 'Commercial teams work with our production and refining businesses to coordinate cargo movements and support the efficient flow of crude oil, refined products and gas.'] },
+  {
+    slug: 'upstream',
+    number: '01',
+    name: 'Blacksand Exploration and Production Company Ltd (BEPCO)',
+    short: 'Exploration, development & production',
+    description: 'High-value onshore and deepwater hydrocarbon production anchored in Nigeria, Angola, Egypt, Oman, and Ghana.',
+    photo: 'offshore',
+    metric: '685,000',
+    metricLabel: 'boe/d portfolio production capacity',
+    assets: [
+      { name: 'Niger Delta onshore & swamp fields', location: 'Nigeria', detail: '195,000 boe/d · Core operating hub' },
+      { name: 'Angola deepwater offshore blocks', location: 'Angola', detail: '210,000 boe/d · Deepwater growth' },
+      { name: 'Western Desert producing concessions', location: 'Egypt', detail: '155,000 boe/d · Onshore oil & gas' },
+      { name: 'Gas condensate joint venture', location: 'Oman', detail: '80,000 boe/d · Strategic JV' },
+      { name: 'Jubilee field participating interest', location: 'Ghana', detail: '45,000 boe/d · Offshore producing asset' },
+    ],
+    paragraphs: [
+      'BEPCO underpins the group’s upstream foundation, balancing mature, low-cost onshore production with deepwater offshore developments and gas-weighted joint ventures. Across five producing countries, our focus is disciplined reservoir stewardship, high facility uptime, and capital-efficient barrel replacement.',
+      'Technical teams in Lagos, Port Harcourt, Luanda, and Cairo work alongside our Houston technology centre to apply subsurface imaging, pressure maintenance, and rigorous well-integrity standards. Every development decision is benchmarked against safety performance, full-cycle resilience, and long-term resource recovery.',
+    ],
+  },
+  {
+    slug: 'downstream',
+    number: '02',
+    name: 'Blacksand Refining & Petrochemicals',
+    short: 'Refining, petrochemicals & retail mobility',
+    description: 'Integrated refining and petrochemical complexes in Nigeria, the UAE, and Morocco, connected to retail forecourts and commercial supply through Blacksand Flow Limited.',
+    photo: 'refinery',
+    metric: '655,000',
+    metricLabel: 'barrels per day refining capacity',
+    assets: [
+      { name: 'Blacksand Petrochemical Complex', location: 'Port Harcourt, Nigeria', detail: '350,000 bpd · Flagship integrated hub' },
+      { name: 'Blacksand Fujairah Refining', location: 'Fujairah, UAE', detail: '200,000 bpd · Export-oriented complex' },
+      { name: 'Maghreb Petro-Refining', location: 'Morocco', detail: '105,000 bpd · Regional fuel supply' },
+      { name: 'Blacksand Flow Limited', location: 'Nigeria & regional markets', detail: 'Retail stations, commercial fuels & lubricants' },
+    ],
+    paragraphs: [
+      'Our downstream business transforms crude oil and condensates into cleaner transport fuels, aviation grades, marine bunkers, and petrochemical feedstocks that sustain industrial growth across Africa and the Middle East. By integrating refining directly with our upstream output, Blacksand strengthens energy security while capturing value across the full barrel.',
+      'Operational discipline centres on high plant availability, turnaround excellence, energy-efficiency improvements, and strict product-quality compliance. Through our retail and mobility subsidiary, Blacksand Flow Limited, refined products extend directly to service stations, commercial fleets, and industrial customers—completing the value chain from reservoir to forecourt.',
+    ],
+  },
+  {
+    slug: 'gas-power',
+    number: '03',
+    name: 'Blacksand LNG Ltd.',
+    short: 'Natural gas, LNG & regional power infrastructure',
+    description: 'Export-scale LNG liquefaction and regional gas distribution connecting West African energy resources with global and domestic power markets.',
+    photo: 'lng',
+    metric: '6.4',
+    metricLabel: 'million tonnes annual LNG capacity',
+    assets: [
+      { name: 'Okoloba LNG export terminal', location: 'Nigeria', detail: '6.4 MTPA · Baseload liquefaction' },
+      { name: 'WestGas infrastructure network', location: 'Ghana', detail: 'Regional transmission & distribution' },
+    ],
+    paragraphs: [
+      'Natural gas sits at the centre of Blacksand’s lower-carbon growth strategy, providing reliable, dispatchable energy for industrialisation and power generation while helping displace higher-emission fuels. Through Okoloba LNG and our controlling stake in WestGas Infrastructure Ghana, we connect upstream gas supply with both contracted export cargoes and regional industrial consumers.',
+      'Operating priorities are anchored in continuous methane detection and abatement, routine-flaring elimination, pipeline integrity, and long-term commercial reliability. We work closely with utilities, industrial manufacturers, and sovereign counterparties to unlock dependable gas-to-power value chains.',
+    ],
+  },
+  {
+    slug: 'trading',
+    number: '04',
+    name: 'Blacksand Global Trading FZE',
+    short: 'Global trading, commercialisation & marine logistics',
+    description: 'Integrated crude, refined products, and LNG trading supported by a dedicated maritime fleet connecting producing basins to global demand centres.',
+    photo: 'shipping',
+    metric: '18',
+    metricLabel: 'vessels in the integrated fleet portfolio',
+    assets: [
+      { name: 'Blacksand Global Trading FZE', location: 'Dubai, UAE', detail: 'Global crude, products & LNG desk' },
+      { name: 'Finance & commercial office', location: 'London, UK', detail: 'Capital markets & risk management' },
+      { name: 'Marine logistics & chartering network', location: 'International', detail: '18-vessel portfolio & sea-lane delivery' },
+    ],
+    paragraphs: [
+      'Blacksand Global Trading serves as the commercial nerve centre of the group, optimising physical flows across crude oil, refined fuels, petrochemicals, and liquefied natural gas. Operating from Dubai with commercial, treasury, and compliance teams in London and Singapore, the desk matches equity production with global refinery and utility demand.',
+      'Our 18-vessel maritime portfolio—strengthened by our strategic alliance with Helios Marine Logistics B.V.—provides scheduling flexibility, cargo reliability, and disciplined counterparty risk management. Tight coordination with upstream and refining operations protects margins through changing freight and commodity cycles.',
+    ],
+  },
 ];
 
 export const board = original.board;
 export const executives = original.executives;
 const milestoneDetails: Record<string, typeof original.milestones> = {
   '1952': [
-    { year: '1952', title: 'Founded in Kano', description: 'Alhaji Ibrahim Alhassan CFR founded Blacksand Oil Company Limited, starting in petroleum distribution.' },
+    { year: '1952', title: 'Founded in Kano', description: 'Alhaji Ibrahim Alhassan CFR established Blacksand Oil Company Limited in Kano, building a regional petroleum distribution and transport network.' },
   ],
   '1991': [
-    { year: '1991', title: 'Leadership under Abdallah Alhassan', description: 'Abdallah Alhassan was appointed group chief executive.' },
-    { year: '1991', title: 'Nigerian Stock Exchange listing', description: 'Blacksand Oil Company Plc listed on the Nigerian Stock Exchange.' },
+    { year: '1991', title: 'Leadership under Abdallah Alhassan', description: 'Abdallah Alhassan was appointed Group Chief Executive Officer, steering the company’s modernisation and entry into capital markets.' },
+    { year: '1991', title: 'Nigerian Stock Exchange listing', description: 'Blacksand Oil Company Plc completed its inaugural listing on the Nigerian Stock Exchange, institutionalising public ownership and governance.' },
   ],
   '2004': [
-    { year: '2004', title: 'Trading opens in Dubai', description: 'Blacksand established Blacksand Global Trading FZE in Dubai.' },
-    { year: '2004', title: 'Blacksand LNG established', description: 'The group formed Blacksand LNG Ltd. as its gas and LNG business.' },
+    { year: '2004', title: 'Trading hub established in Dubai', description: 'Blacksand established Blacksand Global Trading FZE in Dubai, creating a dedicated platform for international crude and product commercialisation.' },
+    { year: '2004', title: 'Blacksand LNG incorporated', description: 'The group incorporated Blacksand LNG Ltd., positioning natural gas and liquefaction as core pillars of long-term energy growth.' },
   ],
   '2020': [
-    { year: '2020', title: 'Anwar Alhassan becomes chairman', description: 'Anwar Alhassan was appointed chairman in the year the group navigated the COVID-19 pandemic.' },
+    { year: '2020', title: 'Anwar Alhassan appointed Chairman', description: 'Anwar Alhassan assumed the chairmanship during unprecedented global disruption, preserving safe operations and balance-sheet resilience.' },
   ],
   '2023': [
-    { year: '2023', title: 'Gas infrastructure expansion', description: 'Blacksand acquired a 60% interest in WestGas Infrastructure Ghana Ltd.' },
+    { year: '2023', title: 'London secondary listing', description: 'Achieved a landmark secondary listing on the London Stock Exchange (LSE: BLSD), broadening institutional investor access and disclosure rigour.' },
+    { year: '2023', title: 'West African gas infrastructure expansion', description: 'Acquired a 60% controlling interest in WestGas Infrastructure Ghana Ltd., extending cross-border gas transmission into regional power markets.' },
   ],
 };
 export const milestones = original.milestones
   .flatMap(item => milestoneDetails[item.year] ?? [item])
   .sort((a, b) => Number(a.year) - Number(b.year));
 export const regions = [
-  { name:'Africa', headline:'Our roots. Our largest operating footprint.', offices:[['Abuja, Nigeria','Corporate headquarters'],['Lagos, Nigeria','Operations headquarters'],['Port Harcourt, Nigeria','Refining & petrochemicals'],['Johannesburg, South Africa','Regional office']], text:'Production, refining and gas infrastructure across Nigeria, Angola, Egypt, Ghana and Morocco.', countries:'Nigeria · Angola · Egypt · Ghana · Morocco · South Africa' },
-  { name:'Middle East', headline:'A connected refining and trading platform.', offices:[['Dubai, UAE','Trading & investments'],['Fujairah, UAE','Refining complex'],['Oman','Gas condensate joint venture']], text:'Refining and commercial capabilities linking regional supply with international markets.', countries:'United Arab Emirates · Oman' },
-  { name:'Europe', headline:'International finance and market connections.', offices:[['London, UK','Finance & compliance']], text:'A commercial and financial presence supporting the wider portfolio.', countries:'United Kingdom' },
-  { name:'Americas', headline:'Technology with a global perspective.', offices:[['Houston, USA','Technology centre']], text:'Technical capabilities that support operations across our business.', countries:'United States' },
-  { name:'Asia-Pacific', headline:'Connecting LNG with growing markets.', offices:[['Singapore','LNG sales hub']], text:'A regional commercial presence supporting international gas markets.', countries:'Singapore' },
+  { name:'Africa', headline:'Foundational production, refining & gas', offices:[['Abuja, Nigeria','Corporate headquarters'],['Lagos, Nigeria','Operations headquarters'],['Port Harcourt, Nigeria','Refining & petrochemicals'],['Johannesburg, South Africa','Regional commercial office']], text:'Our continental backbone spans onshore and deepwater production, flagship refining complexes, LNG liquefaction, and regional gas infrastructure serving rapidly growing economies.', countries:'Nigeria · Angola · Egypt · Ghana · Morocco · South Africa' },
+  { name:'Middle East', headline:'Strategic refining & global trading corridor', offices:[['Dubai, UAE','Global trading & investments'],['Fujairah, UAE','Export refining complex'],['Oman','Gas condensate joint venture']], text:'Located at the crossroads of global energy flows, our Gulf assets integrate export-scale refining, gas condensate production, and physical commodity trading.', countries:'United Arab Emirates · Oman' },
+  { name:'Europe', headline:'Capital markets, finance & compliance', offices:[['London, UK','Finance, treasury & compliance']], text:'Our London office anchors international capital-market engagement, dual-listing compliance, structured trade finance, and risk governance.', countries:'United Kingdom' },
+  { name:'Americas', headline:'Subsurface engineering & applied technology', offices:[['Houston, USA','Global technology centre']], text:'Connecting our assets with leading reservoir engineering, digital subsurface modelling, and deepwater project-delivery expertise.', countries:'United States' },
+  { name:'Asia-Pacific', headline:'LNG commercialisation & demand-centre access', offices:[['Singapore','LNG sales & commercial hub']], text:'Supporting long-term LNG offtake partnerships, spot cargo optimisation, and industrial fuel supply across high-growth Asian markets.', countries:'Singapore' },
 ];
 
 export const priorities: {slug:string; number:string; title:string; description:string; photo:PhotoKey; items:{title:string;body:string}[]}[] = [
-  {slug:'climate',number:'01',title:'Climate & environment',description:'Improving how we use resources, manage emissions and protect the environments around our operations.',photo:'forest',items:[{title:'Emissions & energy',body:'Prioritise operational efficiency, methane management and opportunities to reduce routine emissions across the value chain.'},{title:'Water stewardship',body:'Improve water treatment and reuse, with a focus on the needs of local watersheds and communities.'},{title:'Resources & biodiversity',body:'Consider ecosystem impacts in project planning and apply resource efficiency and waste reduction practices.'}]},
-  {slug:'communities',number:'02',title:'People & communities',description:'Building lasting relationships with the people whose lives and livelihoods intersect with our business.',photo:'wind',items:[{title:'Local opportunity',body:'Support local procurement, skills development and pathways into employment in the places where we operate.'},{title:'Community partnerships',body:'Work with community stakeholders to understand priorities in education, health and access to essential infrastructure.'},{title:'Listening & accountability',body:'Make space for feedback and concerns throughout the life of a project, with appropriate routes for escalation.'}]},
-  {slug:'safety',number:'03',title:'Safety & wellbeing',description:'Putting the safety of people and the integrity of our operations at the centre of how we work.',photo:'refinery',items:[{title:'Process safety',body:'Identify and manage operational hazards through engineering controls, maintenance and continuous learning.'},{title:'People first',body:'Support a workplace where employees and contractors can raise concerns and stop work when conditions are unsafe.'},{title:'Preparedness',body:'Plan for operational incidents and strengthen response capability through training and coordination.'}]},
+  {
+    slug:'climate',
+    number:'01',
+    title:'Climate & environment',
+    description:'Advancing lower-carbon operations through energy efficiency, methane abatement, water stewardship, and disciplined biodiversity management.',
+    photo:'forest',
+    items:[
+      {title:'Emissions & energy efficiency',body:'We embed operational energy efficiency, leak detection and repair (LDAR), methane-abatement engineering, and flaring reduction into asset planning and turnaround execution across upstream, refining, and LNG facilities.'},
+      {title:'Water stewardship',body:'Industrial water consumption is managed through closed-loop treatment, process reuse, and watershed monitoring—balancing operational reliability with the long-term resilience of surrounding communities and ecosystems.'},
+      {title:'Biodiversity & circularity',body:'Environmental and social impact assessments (ESIAs) precede major capital developments, integrating habitat protection, responsible waste management, and progressive land-remediation standards across the asset lifecycle.'},
+    ],
+  },
+  {
+    slug:'communities',
+    number:'02',
+    title:'People & communities',
+    description:'Creating enduring shared value through local content development, skilled employment, education, and transparent host-community engagement.',
+    photo:'wind',
+    items:[
+      {title:'Local content & enterprise',body:'We prioritise indigenous engineering capability, competitive local supplier development, and technical apprenticeships—strengthening domestic industrial ecosystems wherever we operate.'},
+      {title:'Education, health & infrastructure',body:'Community investment programmes are co-designed with local institutions and traditional leaders, focusing on durable access to primary healthcare, STEM education, clean water, and reliable community infrastructure.'},
+      {title:'Grievance & accountability',body:'Structured consultation forums and accessible, non-retaliatory grievance mechanisms ensure communities can raise concerns throughout project lifecycles with documented follow-through and transparent resolution.'},
+    ],
+  },
+  {
+    slug:'safety',
+    number:'03',
+    title:'Safety & wellbeing',
+    description:'Operating high-consequence assets with uncompromising process-safety discipline, personal accountability, and universal stop-work authority.',
+    photo:'refinery',
+    items:[
+      {title:'Process safety & asset integrity',body:'Major-accident hazard prevention rests on layered engineering barriers, preventive maintenance, rigorous management-of-change protocols, and transparent learning from every near-miss and operating incident.'},
+      {title:'Stop-work authority',body:'Every employee and contractor—regardless of role or seniority—holds both the right and the duty to pause work immediately whenever conditions appear unsafe, without fear of reprisal.'},
+      {title:'Emergency readiness',body:'Dedicated response teams conduct regular full-scale drills, marine-containment exercises, and multi-agency coordination simulations to maintain constant readiness across offshore, refining, and transport corridors.'},
+    ],
+  },
 ];
 
 export const articles: {slug:string;category:string;title:string;summary:string;photo:PhotoKey;readTime:string;sections:{heading:string;text:string}[]}[] = [
-  {slug:'a-connected-energy-business',category:'Energy',title:'The strength of a connected energy business.',summary:'How production, processing and supply work together to turn resources into everyday value.',photo:'refinery',readTime:'3 min read',sections:[{heading:'A business built on connections',text:'Energy reaches people through a sequence of connected activities. Exploration and production bring resources into the system. Refining and processing transform them. Trading, transport and distribution connect supply with demand.'},{heading:'Four divisions. One perspective.',text:'Blacksand brings upstream, downstream and refining, gas and power, and trading and supply into one portfolio. Each business has a distinct role, while shared capabilities connect their operations.'},{heading:'Looking beyond individual assets',text:'An integrated perspective helps teams understand the relationship between asset performance, logistics and the markets they serve. It also brings a responsibility to consider safety and environmental impacts across the chain.'}]},
-  {slug:'responsibility-in-every-decision',category:'Responsibility',title:'Progress begins with responsibility.',summary:'Why environmental stewardship, safe operations and community relationships belong in the same conversation.',photo:'forest',readTime:'3 min read',sections:[{heading:'Responsibility is operational',text:'For an energy business, responsibility is expressed through daily decisions: maintaining equipment, managing water, listening to neighbouring communities and making sure people can work safely.'},{heading:'Understanding local priorities',text:'The needs of communities and ecosystems vary between locations. Listening, local knowledge and clear accountability help guide a practical approach to environmental and social priorities.'},{heading:'A clearer view of progress',text:'Meaningful sustainability reporting distinguishes ambitions from measured outcomes. Our renewed website separates areas of focus from verified performance so readers can understand what each statement represents.'}]},
-  {slug:'from-nigerian-roots',category:'Company',title:'Nigerian roots. An international outlook.',summary:'The milestones behind a business that began with petroleum distribution in 1952.',photo:'shipping',readTime:'4 min read',sections:[{heading:'Where the story began',text:'Alhaji Ibrahim Alhassan CFR founded Blacksand Oil Company Limited in 1952. The business began in petroleum distribution, supporting a growing economy and developing the relationships that would shape its future.'},{heading:'Building capability',text:'An exploration licence in 1978 and investment in storage infrastructure in 1982 expanded the company’s capabilities. Subsequent decades brought offshore production, refining and international trading.'},{heading:'A wider horizon',text:'Today, the project portfolio connects African production and refining assets with operations and commercial hubs in the Middle East, Europe, the Americas and Asia-Pacific. Its story continues through the people and partnerships behind each business.'}]},
+  {
+    slug:'a-connected-energy-business',
+    category:'Energy',
+    title:'How integration turns volatility into resilience',
+    summary:'Inside Blacksand’s connected value chain across upstream production, refining, LNG infrastructure, and global maritime trading.',
+    photo:'refinery',
+    readTime:'5 min read',
+    sections:[
+      {heading:'From subsurface to forecourt',text:'Energy markets rarely move in straight lines. By linking upstream production directly to wholly owned and joint-venture refining complexes, Blacksand cushions earnings across commodity cycles while ensuring reliable feedstock supply. Crude oil produced in the Niger Delta and offshore Angola feeds a downstream portfolio spanning 655,000 barrels per day of refining capacity across Nigeria, the UAE, and Morocco—with Blacksand Flow Limited carrying quality-assured fuels and lubricants directly to retail stations and commercial fleets.'},
+      {heading:'Natural gas as a catalyst for growth',text:'Our gas and power company operates at the intersection of energy security and lower-carbon transition. Through the 6.4 MTPA Okoloba LNG export terminal and regional pipeline assets in Ghana, natural gas provides dispatchable baseload power for domestic industry while strengthening Nigeria’s position in seaborne global LNG markets. Operational focus centres on pipeline integrity, commercial uptime, and systematic methane abatement.'},
+      {heading:'Global commercialisation and maritime reach',text:'Blacksand Global Trading FZE connects equity barrels and refined products directly with international demand centres. Backed by an 18-vessel maritime portfolio and commercial desks across Dubai, London, and Singapore, trading and chartering teams optimise cargo placement, freight economics, and counterparty risk—capturing margin from the wellhead to the customer terminal.'},
+    ],
+  },
+  {
+    slug:'responsibility-in-every-decision',
+    category:'Responsibility',
+    title:'Operating with discipline in high-consequence environments',
+    summary:'Why process safety, emissions management, and structured community accountability are inseparable from long-term asset value.',
+    photo:'forest',
+    readTime:'5 min read',
+    sections:[
+      {heading:'Safety as an operational licence',text:'In energy infrastructure, operational excellence begins and ends with keeping people safe and hydrocarbons contained. Our safety framework rests on rigorous barrier management, preventive maintenance, and a culture where every employee and contractor exercises unambiguous stop-work authority. Process safety indicators are reviewed alongside production and financial metrics at the highest levels of the Board.'},
+      {heading:'Emissions, water, and local ecosystems',text:'Lowering operational emissions requires practical engineering delivered asset by asset. Across our complexes, teams target routine-flaring reduction, methane leak detection and repair, heat-recovery efficiency, and closed-loop water treatment. Environmental impact assessments shape site design long before ground is broken, embedding watershed protection and waste reduction into capital approvals.'},
+      {heading:'Partnership built on listening',text:'Enduring energy operations depend on the trust of host communities. Rather than imposing top-down programmes, our community teams engage directly with local representatives, educators, and business owners to align spending on local procurement, technical skills training, healthcare, and reliable infrastructure—supported by transparent grievance channels that track issues through to resolution.'},
+    ],
+  },
+  {
+    slug:'from-nigerian-roots',
+    category:'Company',
+    title:'Seven decades from Kano to global energy corridors',
+    summary:'Tracing Blacksand’s institutional journey from a regional fuel distributor in 1952 to a dual-listed integrated energy company.',
+    photo:'shipping',
+    readTime:'6 min read',
+    sections:[
+      {heading:'An entrepreneurial foundation in northern Nigeria',text:'When Alhaji Ibrahim Alhassan CFR founded Blacksand Oil Company Limited in Kano in 1952, his focus was straightforward: move essential fuels reliably across an expanding national economy. That commitment to supply reliability laid the groundwork for decades of disciplined reinvestment—first into an inaugural Niger Delta exploration licence in 1978, and soon after into a strategic national storage terminal in Kaduna in 1982.'},
+      {heading:'Deepwater ambition and public-market rigour',text:'The 1991 listing on the Nigerian Stock Exchange ushered in a new era of institutional governance under Abdallah Alhassan. Within four years, Blacksand entered deepwater exploration with the Okiri Deep discovery. In 2004, the group launched both its Dubai trading desk and Blacksand LNG Ltd., followed in 2005 by Phase I of the Port Harcourt Petrochemical Complex—assembling the architecture of a modern integrated major.'},
+      {heading:'Continental scale and dual-listing stature',text:'Over the past fifteen years, under Group CEO Samuel Esenbhalu and Chairman Anwar Alhassan, Blacksand broadened its geographic reach through landmark investments in Angola (2012), the US$6.0 billion greenfield Fujairah refining complex (2017), and WestGas Infrastructure Ghana (2023). The 2023 secondary listing on the London Stock Exchange (LSE: BLSD) reflects more than seven decades of continuous execution—rooted in Nigeria, benchmarked against the world.'},
+    ],
+  },
 ];
 
 export const searchPages = [
-  {title:'Home',path:'/',description:'Energy for what comes next'},
+  {title:'Home',path:'/',description:'Integrated Energy. Global Stewardship.'},
   ...navigation.flatMap(group=>group.children.map(([title,path])=>({title,path,description:group.description}))),
   ...businesses.map(b=>({title:b.name,path:`/businesses/${b.slug}`,description:b.description})),
   ...articles.map(a=>({title:a.title,path:`/perspectives/${a.slug}`,description:a.summary})),
-  {title:'Careers',path:'/careers',description:'People, skills and opportunities'},
-  {title:'Contact',path:'/contact',description:'General, commercial and investor enquiries'},
-  {title:'Privacy',path:'/privacy',description:'How this website handles information'},
-  {title:'Accessibility',path:'/accessibility',description:'Using the website and reporting barriers'},
+  {title:'Careers',path:'/careers',description:'Engineering, operations, commercial, and corporate careers'},
+  {title:'Contact',path:'/contact',description:'Corporate, commercial, investor, media, and community enquiries'},
+  {title:'Privacy',path:'/privacy',description:'Data handling and privacy notice for this website'},
+  {title:'Accessibility',path:'/accessibility',description:'Digital accessibility commitments and feedback'},
 ].filter((page,index,array)=>array.findIndex(p=>p.path===page.path)===index);

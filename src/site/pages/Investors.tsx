@@ -1,14 +1,87 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Download, FileText } from 'lucide-react';
-import { financials } from '../content';
-import { PageIntro, Metrics, TextLink, NextPage } from '../components/UI';
+import { financials, financialYear, nairaPerUsd } from '../content';
+import { Brand } from '../components/Shell';
+import { PageIntro, TextLink, NextPage } from '../components/UI';
 
-export function Investors(){
- return <><section className="investor-sculpture"><img src="/brand/sculpture.png" alt="" width="1536" height="1024"/><div className="container"><h1>A long-term<br/><em>investment.</em></h1><p>The performance and businesses behind Blacksand.</p></div></section><section className="section container"><div className="plain-heading"><h2>Financial highlights.</h2><span className="financial-period">FY2024 · USD</span></div><Metrics items={financials}/><p className="data-note">Historical figures from the company profile. Confirmation against audited statements is pending.</p><TextLink to="/investors/financials">Financial performance</TextLink></section><section className="container investor-link-list">{[['Financial performance','Revenue, earnings and assets.','/investors/financials'],['Reports & resources','Financial data and document requests.','/investors/reports'],['Governance','The board and its responsibilities.','/company/governance']].map(([title,text,path])=><Link key={path} to={path}><div><h2>{title}</h2><p>{text}</p></div><ArrowUpRight size={35}/></Link>)}</section><NextPage title="Investor enquiries." to="/contact?topic=investors" link="Contact the team"/></>;
+function FinancialMetrics() {
+  return <div className="financial-metrics">
+    {financials.map(item => <div key={item.label}>
+      <span className="financial-label">{item.label}</span>
+      <strong>{item.nairaValue}</strong>
+      <span className="financial-usd">{item.usdValue}</span>
+    </div>)}
+  </div>;
 }
-export function Financials(){
- return <><PageIntro label="Financial performance" title={<>The numbers.<br/><em>In context.</em></>} text="FY2024 financial highlights. US dollars."/><section className="section container"><Metrics items={financials}/><div className="financial-bars" aria-label="Financial highlights in USD billions">{financials.slice(0,3).map(f=><div key={f.label}><span>{f.label}</span><div className="bar-track"><div style={{width:`${f.raw/58.4*100}%`}}/></div><strong>{f.value}</strong></div>)}</div><div className="table-wrap"><table><caption className="sr-only">FY2024 financial highlights</caption><thead><tr><th scope="col">Metric</th><th scope="col">Amount</th><th scope="col">Period</th></tr></thead><tbody>{financials.map(f=><tr key={f.label}><th scope="row">{f.label}</th><td>{f.value}</td><td>FY2024</td></tr>)}</tbody></table></div><p className="data-note">Historical figures from the company profile, pending verification against audited statements.</p><a className="button button-dark" href="/documents/financial-snapshot-fy2024.csv" download><Download size={20}/> Download data (CSV)</a></section><NextPage to="/investors/reports" title="Reports & resources." link="View resources"/></>;
+
+function CurrencyNote() {
+  return <p className="currency-note">Illustrative dual-currency presentation translated at ₦{nairaPerUsd.toLocaleString('en-NG')} per US$1.00.</p>;
 }
-export function Reports(){
- return <><PageIntro label="Reports & resources" title={<>A closer<br/><em>look.</em></>} text="Financial data and investor documents."/><section className="section container"><div className="download-row"><FileText size={35}/><div><h2>FY2024 financial snapshot</h2><p>Revenue, EBITDA, net income and assets · CSV</p></div><a className="button button-dark" href="/documents/financial-snapshot-fy2024.csv" download>Download <Download size={20}/></a></div><div className="notice"><h2>Request a report.</h2><p>For annual reports, regulatory filings or other investor documents, contact the team.</p><TextLink to="/contact?topic=investors">Investor enquiries</TextLink></div></section><NextPage title="Governance." to="/company/governance" link="Explore governance"/></>;
+
+export function Investors() {
+  return <>
+    <section className="investor-intro container">
+      <div className="breadcrumb"><Link to="/">Home</Link><span aria-hidden="true">/</span><span>Investors</span></div>
+      <div className="investor-intro-grid">
+        <div><h1>Investor <em>relations.</em></h1>
+          <p>Delivering resilient returns through integrated cash flows, disciplined capital allocation, and transparent governance across Lagos and London (LSE: BLSD).</p></div>
+        <div className="investor-brand"><Brand /><span>Investor centre</span></div>
+      </div>
+    </section>
+    <section className="section container investor-highlights">
+      <div className="financial-heading"><h2>Financial highlights</h2><span>FY{financialYear}</span></div>
+      <FinancialMetrics />
+      <CurrencyNote />
+      <TextLink to="/investors/financials">Financial performance</TextLink>
+    </section>
+    <section className="container investor-link-list">
+      {[
+        ['Financial performance', 'Examine group revenue, EBITDA, net income, and asset base in naira and US dollars.', '/investors/financials'],
+        ['Reports & resources', 'Access downloadable FY2026 financial datasets or request statutory reports and filings.', '/investors/reports'],
+        ['Corporate governance', 'Review Board composition, independent oversight, and enterprise risk frameworks.', '/company/governance'],
+      ].map(([title, text, route]) => <Link key={route} to={route}><div><h2>{title}</h2><p>{text}</p></div><ArrowUpRight size={24} /></Link>)}
+    </section>
+    <NextPage title="Investor enquiries" to="/contact?topic=investors" link="Contact the team" />
+  </>;
+}
+
+export function Financials() {
+  const maximum = Math.max(...financials.slice(0, 3).map(item => item.nairaTrillions));
+  return <>
+    <PageIntro label="Financial performance" title={<>Financial <em>performance.</em></>}
+      text={'Consolidated FY' + financialYear + ' highlights reflecting revenue scale, operating earnings, and balance-sheet strength.'} />
+    <section className="section container investor-highlights">
+      <div className="financial-heading"><h2>Financial highlights</h2><span>FY{financialYear}</span></div>
+      <FinancialMetrics />
+      <CurrencyNote />
+      <div className="financial-bars" aria-label="Financial highlights in naira trillions">
+        {financials.slice(0, 3).map(item => <div key={item.label}><span>{item.label}</span>
+          <div className="bar-track" aria-hidden="true"><div style={{ width: item.nairaTrillions / maximum * 100 + '%' }} /></div>
+          <strong>{item.nairaValue}</strong></div>)}
+      </div>
+      <div className="table-wrap"><table><caption className="sr-only">FY{financialYear} financial highlights</caption>
+        <thead><tr><th scope="col">Metric</th><th scope="col">Naira (NGN)</th><th scope="col">US dollars (USD)</th></tr></thead>
+        <tbody>{financials.map(item => <tr key={item.label}><th scope="row">{item.label}</th>
+          <td>{item.nairaValue}</td><td>{item.usdValue}</td></tr>)}</tbody>
+      </table></div>
+      <a className="button button-dark" href="/documents/financial-snapshot-fy2026.csv" download><Download size={20} /> Download data (CSV)</a>
+    </section>
+    <NextPage to="/investors/reports" title="Reports & resources" link="View resources" />
+  </>;
+}
+
+export function Reports() {
+  return <>
+    <PageIntro label="Reports & resources" title={<>Investor <em>resources.</em></>}
+      text="Structured financial datasets and institutional documentation supporting shareholder and analyst review." />
+    <section className="section container">
+      <div className="download-row"><FileText size={30} /><div><h2>FY{financialYear} financial snapshot</h2><p>Consolidated revenue, EBITDA, net income, and total assets in NGN and USD · CSV</p></div>
+        <a className="button button-dark" href="/documents/financial-snapshot-fy2026.csv" download>Download <Download size={20} /></a>
+      </div>
+      <div className="notice"><h2>Request statutory filings &amp; reports</h2><p>Institutional investors, analysts, and shareholders may contact our Investor Relations team for annual reports, regulatory filings, or results materials.</p>
+        <TextLink to="/contact?topic=investors">Investor enquiries</TextLink>
+      </div>
+    </section>
+    <NextPage to="/company/governance" title="Corporate governance" link="Explore governance" />
+  </>;
 }

@@ -245,7 +245,7 @@ const boardMembers: BoardMember[] = [
   { name: 'Dr. Catherine Cole', title: 'Independent Director (HSE & ESG)', type: 'Independent' },
   { name: 'Professor Effiong Bassey', title: 'Independent Director', type: 'Independent' },
   { name: 'Dame Patricia Okoro', title: 'Independent Director', type: 'Independent' },
-  { name: 'Sheikh Khalid Bin Rashid Al-Thani II', title: 'Non-Executive Director (QIA)', type: 'Non-Independent' },
+  { name: 'Sheikh Khalid Bin Rashid Al-Thani II', title: 'Non-Executive Director', type: 'Non-Independent' },
   { name: 'Mrs. Fatima Bello-Gwarzo', title: 'Non-Executive Director', type: 'Non-Independent' },
 ];
 
@@ -253,9 +253,9 @@ const executives: Executive[] = [
   { name: 'Samuel Esenbhalu', title: 'Group Chief Executive Officer' },
   { name: 'Engr. Abdullahi Inuwa', title: 'Group Chief Operating Officer' },
   { name: 'Femi Ayodeji', title: 'Group Chief Financial Officer' },
-  { name: 'James K. Roberts', title: 'Chief Strategy Officer (CSO)' },
+  { name: 'Chinedu Eze', title: 'Chief Strategy Officer (CSO)' },
   { name: 'Amina Diop', title: 'General Counsel & Corporate Secretary' },
-  { name: 'Dr. Ibrahim Bature', title: 'EVP, Upstream' },
+  { name: 'Engr. Ibrahim Bature', title: 'EVP, Upstream' },
   { name: 'Engr. Michael Okafor', title: 'EVP, Downstream & Refining' },
   { name: 'Mr. Emeka C. Nwokolo', title: 'EVP, Gas & Power' },
   { name: 'Aliyu Sani-Bako', title: 'EVP, Trading & Supply' },

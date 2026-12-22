@@ -7,29 +7,29 @@ const eras = [
   {
     start: 1952,
     end: 1982,
-    title: 'Building in Nigeria',
-    summary: 'From petroleum distribution in Kano, Blacksand moved into exploration in the Niger Delta and invested in storage in Kaduna.',
+    title: 'Foundations in Nigeria',
+    summary: 'From petroleum distribution in Kano, Blacksand secured its first Niger Delta exploration licence and commissioned strategic national storage infrastructure in Kaduna.',
     markerY: 66,
   },
   {
     start: 1991,
     end: 2007,
-    title: 'Expanding the business',
-    summary: 'A stock market listing and a move offshore were followed by new businesses in trading, LNG and petrochemicals.',
+    title: 'Public listing & integration',
+    summary: 'Listing on the Nigerian Stock Exchange and breakthrough deepwater discovery paved the way for dedicated trading, LNG export, and petrochemical platforms.',
     markerY: 52,
   },
   {
     start: 2012,
     end: 2019,
-    title: 'Growing across borders',
-    summary: 'Investment in Angola and Fujairah widened the group’s reach. The Blacksand Plc name reflected its new multinational structure.',
+    title: 'Continental & global scale',
+    summary: 'Major investments in Angola deepwater production and the US$6.0 billion Fujairah refining complex culminated in adopting the Blacksand Plc identity.',
     markerY: 39,
   },
   {
     start: 2020,
     end: 2024,
-    title: 'Connecting markets',
-    summary: 'Under Anwar Alhassan’s chairmanship, the group expanded its gas infrastructure interests and added a marine logistics alliance.',
+    title: 'Dual-listed energy corridors',
+    summary: 'Under Chairman Anwar Alhassan, Blacksand achieved a London secondary listing (LSE: BLSD), expanded West African gas infrastructure, and forged a marine logistics alliance.',
     markerY: 26,
   },
 ];
@@ -52,8 +52,8 @@ export function HistoryTimeline() {
           <span aria-current="page">History</span>
         </nav>
         <div className="history-heading">
-          <h1 id="history-title">Built over<br /><em>generations.</em></h1>
-          <p>From a petroleum distributor in Kano to an energy group working across borders. Explore the milestones that shaped Blacksand.</p>
+          <h1 id="history-title">Seven decades of <em>energy.</em></h1>
+          <p>Trace the milestones from petroleum distribution in Kano in 1952 to integrated operations across Africa, the Middle East, Europe, and Asia.</p>
         </div>
         <nav className="history-eras" aria-label="Jump to a period in Blacksand’s history">
           <svg viewBox="0 0 1000 220" preserveAspectRatio="none" aria-hidden="true">

@@ -1,36 +1,104 @@
-export const portraitNames:Record<string,string>={
- 'Anwar Alhassan':'anwar',
- 'Samuel Esenbhalu':'chide',
- 'Femi Ayodeji':'femi',
- 'Dr. Zainab Audu-Nunghe':'amina',
- 'Chief Akintiola Adetokunbo, OFR':'Gemini_Generated_Image_h8mr16h8mr16h8mr',
- 'Sir Harry Johnson':'chidi',
- 'Dr. Catherine Cole':'Gemini_Generated_Image_8ra01z8ra01z8ra0',
- 'Professor Effiong Bassey':'Gemini_Generated_Image_6vbret6vbret6vbr',
- 'Dame Patricia Okoro':'adenike',
- 'Sheikh Khalid Bin Rashid Al-Thani II':'sheikh-al-thani',
- 'Mrs. Fatima Bello-Gwarzo':'Gemini_Generated_Image_g5iabg5iabg5iabg',
- 'Engr. Abdullahi Inuwa':'babatunde',
- 'James K. Roberts':'Gemini_Generated_Image_bhntzdbhntzdbhnt',
- 'Amina Diop':'amina',
- 'Dr. Ibrahim Bature':'Gemini_Generated_Image_750kon750kon750k',
- 'Engr. Michael Okafor':'ayomide',
- 'Mr. Emeka C. Nwokolo':'Gemini_Generated_Image_6nnb586nnb586nnb',
- 'Aliyu Sani-Bako':'Gemini_Generated_Image_ardxopardxopardx',
- 'Ms. Jennifer Nwana':'Gemini_Generated_Image_8ra01z8ra01z8ra0'
+export const portraitNames: Record<string, string> = {
+  'Anwar Alhassan': 'anwar',
+  'Samuel Esenbhalu': 'chide',
+  'Femi Ayodeji': 'femi',
+  'Dr. Zainab Audu-Nunghe': 'amina',
+  'Chief Akintiola Adetokunbo, OFR': 'Gemini_Generated_Image_h8mr16h8mr16h8mr',
+  'Sir Harry Johnson': 'chidi',
+  'Dr. Catherine Cole': 'Gemini_Generated_Image_8ra01z8ra01z8ra0',
+  'Professor Effiong Bassey': 'Gemini_Generated_Image_6vbret6vbret6vbr',
+  'Dame Patricia Okoro': 'adenike',
+  'Sheikh Khalid Bin Rashid Al-Thani II': 'sheikh-al-thani',
+  'Mrs. Fatima Bello-Gwarzo': 'Gemini_Generated_Image_g5iabg5iabg5iabg',
+  'Engr. Abdullahi Inuwa': 'babatunde',
+  'Chinedu Eze': 'Gemini_Generated_Image_bhntzdbhntzdbhnt',
+  'Amina Diop': 'amina',
+  'Engr. Ibrahim Bature': 'Gemini_Generated_Image_750kon750kon750k',
+  'Engr. Michael Okafor': 'ayomide',
+  'Mr. Emeka C. Nwokolo': 'Gemini_Generated_Image_6nnb586nnb586nnb',
+  'Aliyu Sani-Bako': 'Gemini_Generated_Image_ardxopardxopardx',
+  'Ms. Jennifer Nwana': 'Gemini_Generated_Image_8ra01z8ra01z8ra0',
 };
-const profiles:Record<string,string[]>={
- 'Anwar Alhassan':['Anwar Alhassan is Non-Executive Chairman of Blacksand. He leads the board’s work on group strategy, oversight and long-term direction, bringing an international perspective to a business rooted in Nigeria.','His focus is on the relationships between investment, operating performance and responsible growth. As chairman, he supports constructive debate between the board and management and keeps the group’s long-term ambitions in view.'],
- 'Samuel Esenbhalu':['Samuel Esenbhalu leads the group’s businesses and is responsible for delivering Blacksand’s strategy. His remit connects exploration and production, refining, gas and power, and international trading.','Working with business leaders and regional teams, he focuses on operational reliability, commercial performance and the disciplined deployment of capital. Safety and the development of people remain central to the way the group operates.'],
- 'Femi Ayodeji':['Femi Ayodeji leads Blacksand’s financial strategy and the stewardship of group resources. His responsibilities span financial planning, reporting, capital allocation and investor relations.','He works with the board and executive team to assess investment priorities and maintain a clear view of performance across the portfolio. His role connects the long-term needs of the business with financial discipline and transparent reporting.'],
- 'Amina Diop':['Amina Diop oversees legal affairs and corporate secretarial responsibilities at Blacksand. She advises on governance, commercial agreements and the regulatory considerations that accompany an international energy business.','Her work supports the board and management in making informed decisions, maintaining clear corporate processes and managing legal risk across the group’s operating markets.']
+
+const profiles: Record<string, string[]> = {
+  'Anwar Alhassan': [
+    'Anwar Alhassan chairs the Board of Directors of Blacksand Plc, steering long-term corporate strategy, capital allocation discipline, and executive accountability across the group’s global portfolio.',
+    'Representing multi-generational stewardship since the company’s founding in 1952, he oversees strategic partnerships, institutional governance standards, and the group’s expansion across Africa, the Middle East, Europe, and Asia.',
+  ],
+  'Samuel Esenbhalu': [
+    'Samuel Esenbhalu has served as Group Chief Executive Officer since 2007, leading Blacksand’s transformation from a predominantly domestic energy producer into a dual-listed, integrated international energy company.',
+    'He holds executive accountability for safe, reliable operations across upstream exploration and production, refining and petrochemicals, LNG and power infrastructure, and global trading and shipping.',
+  ],
+  'Femi Ayodeji': [
+    'Femi Ayodeji is Group Chief Financial Officer and Executive Director, responsible for financial strategy, balance-sheet resilience, treasury operations, investor relations, and rigorous capital deployment.',
+    'He partners with the Board and business heads to align investment hurdles, dividend discipline, and funding structures with dual-listing standards in Lagos and London.',
+  ],
+  'Dr. Zainab Audu-Nunghe': [
+    'Dr. Zainab Audu-Nunghe serves as Lead Independent Director, acting as the principal point of alignment among independent directors on board effectiveness, executive succession, and shareholder protection.',
+    'She provides independent challenge on strategic capital decisions, stakeholder transparency, and matters requiring heightened governance scrutiny.',
+  ],
+  'Chief Akintiola Adetokunbo, OFR': [
+    'Chief Akintiola Adetokunbo, OFR, is an Independent Director with deep specialisation in corporate governance, institutional ethics, and regulatory frameworks across public-market enterprises.',
+    'He oversees board committee effectiveness, director fiduciary standards, and the continuous alignment of Blacksand’s governance charter with international best practice.',
+  ],
+  'Sir Harry Johnson': [
+    'Sir Harry Johnson serves as Independent Director with primary focus on finance, audit, and internal control assurance across multi-jurisdictional energy operations.',
+    'He brings rigorous oversight to financial reporting integrity, external audit independence, enterprise risk frameworks, and capital-market disclosure standards.',
+  ],
+  'Dr. Catherine Cole': [
+    'Dr. Catherine Cole is an Independent Director dedicated to health, safety, environment, and sustainability (HSE & ESG) governance across high-consequence industrial assets.',
+    'She integrates process safety metrics, methane abatement targets, biodiversity stewardship, and host-community resilience directly into the Board’s review of operating performance and major capital projects.',
+  ],
+  'Professor Effiong Bassey': [
+    'Professor Effiong Bassey serves as an Independent Director, bringing analytical depth in energy economics, macroeconomic risk, and long-horizon portfolio strategy.',
+    'He advises the Board on the resilience of capital investments under shifting commodity cycles, energy-transition pathways, and geopolitical dynamics.',
+  ],
+  'Dame Patricia Okoro': [
+    'Dame Patricia Okoro is an Independent Director contributing broad commercial judgment, stakeholder oversight, and operational governance experience.',
+    'Her board mandate encompasses evaluating management execution, strengthening institutional accountability, and safeguarding long-term value creation for shareholders and host nations.',
+  ],
+  'Sheikh Khalid Bin Rashid Al-Thani II': [
+    'Sheikh Khalid Bin Rashid Al-Thani II is Chief Executive Officer of Dunecrest Energy Investments, a UAE-based investment house specialising in strategic energy and industrial infrastructure.',
+    'As a Non-Executive Director of Blacksand Plc, he brings an international institutional investor’s perspective to cross-border capital allocation, Gulf-Africa commercial corridors, and joint-venture governance.',
+  ],
+  'Mrs. Fatima Bello-Gwarzo': [
+    'Mrs. Fatima Bello-Gwarzo serves as a Non-Executive Director, contributing to board deliberations on enterprise performance, strategic continuity, and the stewardship of core operating subsidiaries.',
+    'She reinforces the alignment between long-term shareholder interests, prudent risk appetite, and disciplined execution across the group.',
+  ],
+  'Engr. Abdullahi Inuwa': [
+    'Engr. Abdullahi Inuwa is Group Chief Operating Officer, holding enterprise-wide responsibility for operational excellence, asset integrity, turnaround planning, and safe production delivery.',
+    'He directs cross-business operational standards, engineering reliability programmes, and incident-prevention disciplines across upstream, refining, gas, and logistics assets.',
+  ],
+  'Chinedu Eze': [
+    'Chinedu Eze serves as Chief Strategy Officer, leading corporate strategy, portfolio optimisation, mergers and acquisitions, and long-term market intelligence.',
+    'He connects commercial, macroeconomic, and energy-transition analysis directly with investment screening and executive capital-allocation decisions.',
+  ],
+  'Amina Diop': [
+    'Amina Diop is General Counsel and Corporate Secretary, overseeing global legal affairs, regulatory compliance, ethics programmes, and board governance administration.',
+    'She advises on complex joint-venture agreements, cross-border financing, sovereign frameworks, and statutory obligations across all operating jurisdictions.',
+  ],
+  'Engr. Ibrahim Bature': [
+    'Engr. Ibrahim Bature leads Blacksand Exploration and Production Company Ltd (BEPCO) as Executive Vice President, Upstream.',
+    'He oversees exploration campaigns, deepwater and onshore field development, reservoir management, and disciplined production delivery across Nigeria, Angola, Egypt, Oman, and Ghana.',
+  ],
+  'Engr. Michael Okafor': [
+    'Engr. Michael Okafor is Executive Vice President, Downstream & Refining, directing refining, petrochemical manufacturing, product quality, and distribution networks.',
+    'He drives plant availability, feedstock integration, process safety, and margin optimisation across the group’s complexes in Nigeria, the UAE, and Morocco.',
+  ],
+  'Mr. Emeka C. Nwokolo': [
+    'Mr. Emeka C. Nwokolo leads Blacksand LNG Ltd. as Executive Vice President, Gas & Power, steering LNG export infrastructure and regional gas distribution networks.',
+    'His mandate spans commercial offtake agreements, pipeline reliability, methane management, and expanding domestic and regional access to lower-carbon natural gas.',
+  ],
+  'Aliyu Sani-Bako': [
+    'Aliyu Sani-Bako is Executive Vice President, Trading & Supply, leading Blacksand Global Trading FZE and its integrated maritime logistics platform.',
+    'He directs global crude oil, refined product, and LNG commercialisation, harmonising cargo optimisation, risk management, and vessel scheduling across international trading hubs.',
+  ],
+  'Ms. Jennifer Nwana': [
+    'Ms. Jennifer Nwana serves as Executive Vice President, New Energy, leading the evaluation and incubation of commercially viable lower-carbon and emerging energy solutions.',
+    'She works alongside engineering, strategy, and finance teams to position Blacksand for evolving global demand across cleaner fuels, industrial decarbonisation, and power integration.',
+  ],
 };
-export function biography(person:{name:string;title:string}):string[]{
- if(profiles[person.name])return profiles[person.name];
- const name=person.name.replace(/^(Dr\.|Engr\.|Mr\.|Ms\.|Mrs\.|Chief|Sir|Dame|Professor|Sheikh) /,'');
- if(/Independent|Non-Executive/.test(person.title))return [`${name} serves as ${person.title} on the Blacksand board, contributing to oversight of the group’s strategy, performance and responsibilities to stakeholders.`,/Finance|Audit/.test(person.title)?'The role brings particular attention to financial reporting, assurance and the discipline behind capital decisions. Working with fellow directors and management, the focus is on sound controls and a clear understanding of risk.':/HSE|ESG/.test(person.title)?'The role brings particular attention to operational safety, environmental stewardship and the group’s relationships with communities. These considerations help connect business performance with long-term responsibility.':'Through board discussion and review, the role supports constructive challenge, clear accountability and decisions that consider the long-term interests of the business.'];
- if(/Operating/.test(person.title))return [`${name} is responsible for operational delivery across the Blacksand portfolio, aligning the work of business units with group priorities.`,'The role focuses on asset reliability, process safety and coordination between technical teams. It also supports the sharing of operating experience across sites and the development of capabilities needed for the next stage of growth.'];
- if(/Strategy/.test(person.title))return [`${name} leads group strategy, evaluating opportunities across the energy portfolio and helping shape the business’s long-term direction.`,'Working with commercial and operating teams, the role connects market analysis, partnerships and investment priorities. The focus is on opportunities that complement Blacksand’s existing capabilities and can be delivered with discipline.'];
- const focus=/Upstream/.test(person.title)?'exploration and production':/Refining/.test(person.title)?'refining and petrochemicals':/Gas/.test(person.title)?'gas infrastructure, LNG and power':/Trading/.test(person.title)?'trading, supply and marine logistics':'new energy and emerging technologies';
- return [`${name} leads the group’s work in ${focus}, bringing together business planning, technical delivery and the needs of the markets Blacksand serves.`,'The role works closely with regional teams and group functions to build capability, assess opportunities and maintain operational discipline. Safety, responsible resource use and long-term performance guide those decisions.'];
+
+export function biography(person: { name: string; title: string }): string[] {
+  return profiles[person.name] ?? [person.name + ' serves as ' + person.title + ' at Blacksand.'];
 }

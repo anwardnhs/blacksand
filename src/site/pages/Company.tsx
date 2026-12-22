@@ -7,25 +7,123 @@ import { PageIntro, Metrics, Reveal, TextLink, Photo, NextPage } from '../compon
 import { WorldMap } from '../components/WorldMap';
 import { HistoryTimeline } from '../components/HistoryTimeline';
 
-export function Company(){
- return <><PageIntro label="Company" title={<>Built in Nigeria.<br/><em>Working worldwide.</em></>} text="Blacksand. Since 1952."/><div className="company-cover"><Photo name="workers" eager/><span>People make the difference.</span></div><section className="section container company-story"><h2>Seven decades.<br/><em>Still moving.</em></h2><div><p className="large-copy">We began with petroleum distribution. Today, we produce, refine and trade energy across international markets.</p><p>Our businesses span exploration and production, refining and petrochemicals, gas and power, and trading and supply. From our corporate headquarters in Abuja and operations headquarters in Lagos, we connect local expertise with an international network.</p><TextLink to="/company/history">Our history</TextLink></div></section><section className="container company-facts"><Metrics items={facts}/></section><section className="section container company-links"><Link to="/company/leadership"><span>People</span><h2>Our leadership.</h2><ArrowUpRight/></Link><Link to="/company/governance"><span>Accountability</span><h2>Governance.</h2><ArrowUpRight/></Link><Link to="/company/global-presence"><span>Locations</span><h2>Our world.</h2><ArrowUpRight/></Link></section><section className="company-archive"><Photo name="history"/><div><h2>It began<br/><em>with ambition.</em></h2><p>Alhaji Ibrahim Alhassan CFR founded Blacksand Oil Company Limited in 1952.</p><TextLink to="/company/founder">Our founder</TextLink></div></section></>;
+export function Company() {
+  return <>
+    <PageIntro label="Company" title={<>From Kano to<br /><em>global energy corridors.</em></>}
+      text="Founded in 1952 as a regional fuel distributor, Blacksand Plc has evolved into a dual-listed, integrated energy company spanning Africa, the Middle East, Europe, and Asia." />
+    <div className="company-cover"><Photo name="workers" eager /><span>Operations &amp; engineering teams</span></div>
+    <section className="section container company-story">
+      <h2>An integrated<br /><em>energy mandate.</em></h2>
+      <div>
+        <p className="large-copy">We deliver reliable energy at industrial scale—combining upstream discipline, world-class refining, natural gas infrastructure, and global trading.</p>
+        <p>Anchored by our corporate headquarters in Abuja and operations headquarters in Lagos, Blacksand operates four interdependent operating companies designed to perform across commodity cycles, strengthen regional energy security, and create enduring value for shareholders and host nations.</p>
+        <TextLink to="/company/history">Explore our history</TextLink>
+      </div>
+    </section>
+    <section className="container company-facts"><Metrics items={facts} /></section>
+    <section className="section container company-links">
+      {[
+        ['Leadership', 'Board & executive committee', '/company/leadership'],
+        ['Governance', 'Board oversight & accountability', '/company/governance'],
+        ['Footprint', 'Global operating presence', '/company/global-presence'],
+      ].map(([label, title, path]) => <Link key={path} to={path}><span>{label}</span><h2>{title}</h2><ArrowUpRight /></Link>)}
+    </section>
+    <section className="company-archive"><Photo name="history" /><div>
+      <h2>Our founder</h2><p>Alhaji Ibrahim Alhassan CFR established Blacksand Oil Company Limited in Kano in 1952, laying the foundation for over seven decades of industrial stewardship.</p>
+      <TextLink to="/company/founder">Read his profile</TextLink>
+    </div></section>
+  </>;
 }
-type Person={name:string;title:string};
-function Portrait({person,className=''}:{person:Person;className?:string}){return <img className={`portrait ${className}`} src={`/media/${portraitNames[person.name] || 'ayomide'}-portrait.jpg`} alt={person.name} loading="lazy" width="700" height="875"/>;}
-export function Leadership(){
- const [group,setGroup]=useState('board');const people=group==='board'?board:executives;
- const [selected,setSelected]=useState<Person|null>(null);const dialog=useRef<HTMLDialogElement>(null);
- useEffect(()=>{if(selected)dialog.current?.showModal();},[selected]);
- const lead=people[0];
- return <><PageIntro label="Leadership" title={<>The people<br/><em>moving us forward.</em></>} text="Our board and executive team."/><section className="container leadership-section"><div className="segmented" aria-label="Leadership group">{[['board','Board of directors'],['executive','Executive team']].map(([key,label])=><button key={key} aria-pressed={group===key} onClick={()=>setGroup(key)}>{label}</button>)}</div><div className="lead-feature" key={group}><Portrait person={lead}/><div><p className="person-role">{lead.title}</p><h2>{lead.name}</h2>{biography(lead).map(p=><p key={p}>{p}</p>)}</div></div><div className="portrait-grid">{people.slice(1).map(person=><Reveal key={person.name}><article className="portrait-card"><button onClick={()=>setSelected(person)} aria-label={`Read ${person.name} profile`}><div className="portrait-image"><Portrait person={person}/><span className="portrait-open"><ArrowUpRight size={27}/></span></div><h2>{person.name}</h2><p>{person.title}</p></button></article></Reveal>)}</div></section><dialog className="profile-dialog" ref={dialog} onClose={()=>setSelected(null)} onClick={e=>{if(e.target===e.currentTarget)dialog.current?.close();}} aria-labelledby="profile-name">{selected&&<div className="profile-inner"><button className="profile-close icon-button" onClick={()=>dialog.current?.close()} aria-label="Close profile"><X/></button><Portrait person={selected}/><div className="profile-copy"><p className="person-role">{selected.title}</p><h2 id="profile-name">{selected.name}</h2>{biography(selected).map(p=><p key={p}>{p}</p>)}</div></div>}</dialog><NextPage to="/company/governance" title="Governance." link="How we are governed"/></>;
+
+type Person = { name: string; title: string };
+
+function Portrait({ person, className = '' }: { person: Person; className?: string }) {
+  return <img className={'portrait ' + className} src={'/media/' + (portraitNames[person.name] || 'ayomide') + '-portrait.jpg'}
+    alt={person.name} loading="lazy" width="700" height="875" />;
 }
-export function Governance(){
- return <><PageIntro label="Governance" title={<>Good governance.<br/><em>Clear responsibilities.</em></>} text="The board sets direction. Management delivers the strategy."/><section className="governance-statement container"><h2>Accountability<br/>at every level.</h2><p>Independent perspectives and financial discipline support the decisions we make. Our board oversees group strategy, risk and performance; the executive team is responsible for running the business.</p></section><section className="container governance-rows">{[['Strategy & performance','The board reviews group direction, investment priorities and delivery against strategic objectives.'],['Risk & assurance','Financial reporting, internal controls and operational risks have clear ownership and review.'],['People & responsibility','Safety, conduct and the long-term interests of stakeholders inform leadership decisions.']].map(([t,p])=><div key={t}><h2>{t}</h2><p>{p}</p></div>)}</section><section className="section container split-copy"><h2>Our board.</h2><div><p>Meet the directors responsible for oversight of Blacksand.</p><TextLink to="/company/leadership">Board of directors</TextLink></div></section><NextPage to="/contact?topic=investors" title="Governance enquiries." link="Contact the team"/></>;
+
+export function Leadership() {
+  const [group, setGroup] = useState('board');
+  const people = group === 'board' ? board : executives;
+  const [selected, setSelected] = useState<Person | null>(null);
+  const dialog = useRef<HTMLDialogElement>(null);
+  useEffect(() => { if (selected) dialog.current?.showModal(); }, [selected]);
+  const lead = people[0];
+  return <>
+    <PageIntro label="Leadership" title={<>Board &amp; <em>executive team.</em></>}
+      text="The directors providing independent oversight and the executive leaders accountable for safe, disciplined operational delivery across the group." />
+    <section className="container leadership-section">
+      <div className="segmented" aria-label="Leadership group">
+        {[['board', 'Board of directors'], ['executive', 'Executive team']].map(([key, label]) =>
+          <button key={key} aria-pressed={group === key} onClick={() => setGroup(key)}>{label}</button>)}
+      </div>
+      <div className="lead-feature" key={group}>
+        <Portrait person={lead} />
+        <div><p className="person-role">{lead.title}</p><h2>{lead.name}</h2>{biography(lead).map(p => <p key={p}>{p}</p>)}</div>
+      </div>
+      <div className="portrait-grid">{people.slice(1).map(person =>
+        <Reveal key={person.name}><article className="portrait-card">
+          <button onClick={() => setSelected(person)} aria-label={'Read ' + person.name + ' profile'}>
+            <div className="portrait-image"><Portrait person={person} /><span className="portrait-open"><ArrowUpRight size={25} /></span></div>
+            <h2>{person.name}</h2><p>{person.title}</p>
+          </button>
+        </article></Reveal>)}</div>
+    </section>
+    <dialog className="profile-dialog" ref={dialog} onClose={() => setSelected(null)}
+      onClick={e => { if (e.target === e.currentTarget) dialog.current?.close(); }} aria-labelledby="profile-name">
+      {selected && <div className="profile-inner">
+        <button className="profile-close icon-button" onClick={() => dialog.current?.close()} aria-label="Close profile"><X /></button>
+        <Portrait person={selected} />
+        <div className="profile-copy"><p className="person-role">{selected.title}</p><h2 id="profile-name">{selected.name}</h2>
+          {biography(selected).map(p => <p key={p}>{p}</p>)}</div>
+      </div>}
+    </dialog>
+    <NextPage to="/company/governance" title="Corporate governance" link="How we are governed" />
+  </>;
 }
-export function History(){
- return <><HistoryTimeline /><NextPage to="/company" title="Blacksand today." link="About the company" /></>;
+
+export function Governance() {
+  return <>
+    <PageIntro label="Governance" title={<>Board oversight &amp; <em>institutional rigour.</em></>}
+      text="Our governance architecture connects executive accountability directly to an independent, experienced Board benchmarked against dual-listing standards in Lagos and London." />
+    <section className="governance-statement container">
+      <h2>Mandate &amp; oversight</h2>
+      <p>Clear delegations of authority link capital allocation, operating risk, and ethical conduct to Board scrutiny. Directors evaluate major investments, reserve resilience, audit assurance, and non-financial performance with long-term shareholder and host-nation stewardship in mind.</p>
+    </section>
+    <section className="container governance-rows">
+      {[
+        ['Strategy & capital discipline', 'The Board approves long-range corporate strategy, portfolio allocation, major capital expenditures, and dividend frameworks to safeguard returns across commodity cycles.'],
+        ['Risk, audit & assurance', 'Enterprise risk management, internal controls, financial reporting integrity, and external audit independence are overseen through defined committee charters and direct reporting lines.'],
+        ['HSE, ethics & stakeholder trust', 'Process safety metrics, emissions performance, anti-bribery compliance, and host-community outcomes inform the Board’s continuous assessment of executive delivery.'],
+      ].map(([title, body]) => <div key={title}><h2>{title}</h2><p>{body}</p></div>)}
+    </section>
+    <section className="section container split-copy"><h2>Board of directors</h2><div>
+      <p>Review the profiles and mandates of the independent, non-executive, and executive directors serving on the Blacksand Plc Board.</p><TextLink to="/company/leadership">View the board</TextLink>
+    </div></section>
+    <NextPage to="/contact?topic=investors" title="Governance enquiries" link="Contact the team" />
+  </>;
 }
-export function Founder(){
- return <><PageIntro label="Founder" title={<>Alhaji Ibrahim<br/><em>Alhassan CFR.</em></>} text="Founder, Blacksand Oil Company Limited."/><section className="section container founder-layout"><div className="founder-type"><span>1952</span><p>The beginning of Blacksand.</p></div><div className="prose"><h2>An entrepreneur’s<br/>conviction.</h2><p>Born in Kano State, Ibrahim Alhassan began in fuel distribution and transportation, building a business around the needs of a growing economy.</p><p>He founded Blacksand Oil Company Limited in 1952. Over the following decades, the business expanded into storage infrastructure and secured its first exploration licence in the Niger Delta in 1978.</p><p>The enterprise continued to evolve through the leadership of Abdallah Alhassan and, later, Anwar Alhassan.</p><TextLink to="/company/history">The company’s journey</TextLink></div></section><NextPage to="/company/leadership" title="The next generation." link="Our leadership"/></>;
+
+export function History() {
+  return <><HistoryTimeline /><NextPage to="/company" title="Company overview" link="About the company" /></>;
 }
-export function GlobalPresence(){return <><WorldMap/><NextPage to="/businesses" title="The companies behind the network." link="Our businesses"/></>;}
+
+export function Founder() {
+  return <>
+    <PageIntro label="Founder" title={<>Alhaji Ibrahim<br /><em>Alhassan CFR.</em></>} text="Founder, Blacksand Oil Company Limited (1952)." />
+    <section className="section container founder-layout">
+      <div className="founder-type"><span>1952</span><p>Year established</p></div>
+      <div className="prose"><h2>Foundations built in Kano</h2>
+        <p>Alhaji Ibrahim Alhassan CFR established Blacksand Oil Company Limited in Kano State in 1952, building a dependable fuel distribution and transport enterprise that served northern Nigeria’s post-war commercial growth.</p>
+        <p>Guided by a conviction that indigenous enterprises should participate across the full energy value chain, he led the group into strategic storage infrastructure and secured its inaugural onshore exploration licence in the Niger Delta Basin in 1978.</p>
+        <p>Subsequent generations of leadership—under Abdallah Alhassan and later Chairman Anwar Alhassan alongside Group CEO Samuel Esenbhalu—carried that mandate forward into deepwater production, international refining, LNG export, and dual public-market listings.</p>
+        <TextLink to="/company/history">Explore our full history</TextLink>
+      </div>
+    </section>
+    <NextPage to="/company/leadership" title="Current leadership" link="Meet the team" />
+  </>;
+}
+
+export function GlobalPresence() {
+  return <><WorldMap /><NextPage to="/businesses" title="Operating businesses" link="Our businesses" /></>;
+}

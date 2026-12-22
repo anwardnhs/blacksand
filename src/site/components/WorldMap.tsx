@@ -23,7 +23,7 @@ export function WorldMap(){
  const origin=point(hubs[1]);
  function pick(index:number){setSelected(index);setRegion(hubs[index].region);}
  return <section className="world-network">
-  <div className="network-top container"><h1>Our world.</h1><p>Operating assets. Local teams.<br/>International connections.</p></div>
+  <div className="network-top container"><h1>Global presence.</h1><p>Explore our producing basins, refining hubs, trading desks, and technical centres across five regions.</p></div>
   <div className="network-viewport"><svg className="network-map" viewBox="0 0 1000 510" aria-labelledby="map-title map-description">
    <title id="map-title">Blacksand global network</title><desc id="map-description">Select a city to explore our offices. All locations are also available in the buttons below the map. Connecting lines represent company relationships, not transport routes.</desc>
    <defs><pattern id="map-dots" width="4.5" height="4.5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#899878"/></pattern><linearGradient id="route-gradient"><stop stopColor="#E4E6C3"/><stop offset="1" stopColor="#899878"/></linearGradient></defs>
