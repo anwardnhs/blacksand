@@ -28,7 +28,7 @@ const profiles: Record<string, string[]> = {
   ],
   'Anwar Alhassan': [
     'Anwar Alhassan has chaired the Board of Blacksand Plc since 2020. His non-executive remit covers board effectiveness, oversight of strategy and capital allocation, and accountability of the Group CEO.',
-    'As Group Chief Executive Officer of Danhassan & Co., he brings an investor’s perspective to board deliberations. Danhassan is among Blacksand’s major shareholders following its participation in the 2008 recapitalisation.',
+    'He brings experience in infrastructure investment and long-term capital allocation to board deliberations.',
   ],
   'Samuel Esenbhalu': [
     'Samuel Esenbhalu has served as Group Chief Executive Officer since 2007, leading Blacksand’s transformation from a predominantly domestic energy producer into a dual-listed, integrated international energy company.',

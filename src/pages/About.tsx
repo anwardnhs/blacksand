@@ -135,7 +135,7 @@ const generations: Generation[] = [
   {
     id: 2,
     generation: '2ND GENERATION: THE EXPANSION ERA',
-    name: 'Abdallah Alhassan CON (1950 – 2020)',
+    name: 'Bashir Danladi CON (1950 – 2020)',
     title: 'GCEO (1991–2007); Chairman (2007-2020)',
     image: '/images/abdallah.png', // Placeholder image
     summary: (
@@ -189,11 +189,11 @@ const milestones: Milestone[] = [
   { year: '1952', title: 'Pioneer Era Begins', description: 'Blacksand Oil Company Limited founded by Alhaji Ibrahim Alhassan CFR in Kano.' },
   { year: '1978', title: 'First Upstream Asset', description: 'Acquired first indigenous onshore exploration license (OML) in the Niger Delta Basin.' },
   { year: '1982', title: 'Domestic Infrastructure', description: 'Completed construction of a major national Storage and Product Depot in Kaduna.' },
-  { year: '1991', title: 'Expansion Era & Landmark IPO', description: 'Abdallah Alhassan appointed GCEO. Blacksand Oil Company Plc. lists on the Nigerian Stock Exchange.' },
+  { year: '1991', title: 'Expansion Era & Landmark IPO', description: 'Bashir Danladi appointed GCEO. Blacksand Oil Company Plc. lists on the Nigerian Stock Exchange.' },
   { year: '1995', title: 'Offshore Entry', description: 'Entered offshore drilling operations and made the first oil discovery in the Okiri Deep Field.' },
   { year: '2004', title: 'Trading & Midstream', description: 'Established Blacksand Global Trading FZE in Dubai and Blacksand LNG Ltd.' },
   { year: '2005', title: 'Downstream Flagship', description: 'Commissioning of the first phase of the Blacksand Petrochemical Complex in Port Harcourt.' },
-  { year: '2007', title: 'Leadership Transition', description: 'Samuel Esenbhalu appointed GCEO; Abdallah Alhassan becomes Non-Executive Chairman.' },
+  { year: '2007', title: 'Leadership Transition', description: 'Samuel Esenbhalu appointed GCEO; Bashir Danladi becomes Non-Executive Chairman.' },
   { year: '2012', title: 'International Upstream M&A', description: 'Acquired 51% controlling interest in Azura E&P Angola Ltd. for $3.5 billion.' },
   { year: '2017', title: 'Middle East Expansion', description: 'Completed $6 billion greenfield Blacksand Fujairah Refining & Petrochemicals facility.' },
   { year: '2019', title: 'Corporate Rebranding', description: 'Name officially changed to Blacksand Plc., reflecting its multinational holding structure.' },

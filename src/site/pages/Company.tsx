@@ -17,7 +17,6 @@ export function Company() {
       <div>
         <p className="large-copy">We deliver reliable energy at industrial scale—combining upstream discipline, world-class refining, natural gas infrastructure, and global trading.</p>
         <p>Anchored by our corporate headquarters in Abuja and operations headquarters in Lagos, Blacksand operates four interdependent operating companies designed to perform across commodity cycles, strengthen regional energy security, and create enduring value for shareholders and host nations.</p>
-        <p>Danhassan &amp; Co. is among Blacksand’s major shareholders, having joined the register through the 2008 recapitalisation.</p>
         <TextLink to="/company/history">Explore our history</TextLink>
       </div>
     </section>
@@ -117,7 +116,7 @@ export function Founder() {
       <div className="prose"><h2>Foundations built in Kano</h2>
         <p>Fadil Umar established Blacksand Oil Company Limited in Kano State in 1952, building a dependable fuel distribution and transport enterprise that served northern Nigeria’s post-war commercial growth.</p>
         <p>Guided by a conviction that indigenous enterprises should participate across the full energy value chain, he led the group into strategic storage infrastructure and secured its inaugural onshore exploration licence in the Niger Delta Basin in 1978.</p>
-        <p>Subsequent leaders, including Abdallah Alhassan and Group CEO Samuel Esenbhalu, carried that mandate forward into deepwater production, international refining, LNG export, and dual public-market listings. Anwar Alhassan joined as Chairman in 2020.</p>
+        <p>Subsequent leaders, including Bashir Danladi and Group CEO Samuel Esenbhalu, carried that mandate forward into deepwater production, international refining, LNG export, and dual public-market listings. Anwar Alhassan joined as Chairman in 2020.</p>
         <TextLink to="/company/history">Explore our full history</TextLink>
       </div>
     </section>
