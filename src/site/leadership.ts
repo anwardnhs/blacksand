@@ -1,5 +1,6 @@
 export const portraitNames: Record<string, string> = {
   'Anwar Alhassan': 'anwar',
+  'Ms. Nneka Lawal': 'naida',
   'Samuel Esenbhalu': 'chide',
   'Femi Ayodeji': 'femi',
   'Dr. Zainab Audu-Nunghe': 'amina',
@@ -21,17 +22,21 @@ export const portraitNames: Record<string, string> = {
 };
 
 const profiles: Record<string, string[]> = {
+  'Ms. Nneka Lawal': [
+    'Nneka Lawal serves as Group Chief Financial Officer, overseeing financial reporting, treasury and capital planning.',
+    'She works with operating company finance teams on funding priorities and financial performance.',
+  ],
   'Anwar Alhassan': [
-    'Anwar Alhassan chairs the Board of Directors of Blacksand Plc, steering long-term corporate strategy, capital allocation discipline, and executive accountability across the group’s global portfolio.',
-    'Representing multi-generational stewardship since the company’s founding in 1952, he oversees strategic partnerships, institutional governance standards, and the group’s expansion across Africa, the Middle East, Europe, and Asia.',
+    'Anwar Alhassan has chaired the Board of Blacksand Plc since 2020. His non-executive remit covers board effectiveness, oversight of strategy and capital allocation, and accountability of the Group CEO.',
+    'As Group Chief Executive Officer of Danhassan & Co., he brings an investor’s perspective to board deliberations. Danhassan is among Blacksand’s major shareholders following its participation in the 2008 recapitalisation.',
   ],
   'Samuel Esenbhalu': [
     'Samuel Esenbhalu has served as Group Chief Executive Officer since 2007, leading Blacksand’s transformation from a predominantly domestic energy producer into a dual-listed, integrated international energy company.',
     'He holds executive accountability for safe, reliable operations across upstream exploration and production, refining and petrochemicals, LNG and power infrastructure, and global trading and shipping.',
   ],
   'Femi Ayodeji': [
-    'Femi Ayodeji is Group Chief Financial Officer and Executive Director, responsible for financial strategy, balance-sheet resilience, treasury operations, investor relations, and rigorous capital deployment.',
-    'He partners with the Board and business heads to align investment hurdles, dividend discipline, and funding structures with dual-listing standards in Lagos and London.',
+    'Femi Ayodeji serves as a Non-Executive Director of Blacksand Plc. A senior executive at Danhassan & Co., he brings experience in capital allocation and portfolio finance.',
+    'He contributes to board discussions on financial resilience, investment appraisal and long-term shareholder value.',
   ],
   'Dr. Zainab Audu-Nunghe': [
     'Dr. Zainab Audu-Nunghe serves as Lead Independent Director, acting as the principal point of alignment among independent directors on board effectiveness, executive succession, and shareholder protection.',

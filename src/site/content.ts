@@ -138,7 +138,7 @@ export const board = original.board;
 export const executives = original.executives;
 const milestoneDetails: Record<string, typeof original.milestones> = {
   '1952': [
-    { year: '1952', title: 'Founded in Kano', description: 'Alhaji Ibrahim Alhassan CFR established Blacksand Oil Company Limited in Kano, building a regional petroleum distribution and transport network.' },
+    { year: '1952', title: 'Founded in Kano', description: 'Fadil Umar established Blacksand Oil Company Limited in Kano, building a regional petroleum distribution and transport network.' },
   ],
   '1991': [
     { year: '1991', title: 'Leadership under Abdallah Alhassan', description: 'Abdallah Alhassan was appointed Group Chief Executive Officer, steering the company’s modernisation and entry into capital markets.' },
@@ -241,7 +241,7 @@ export const articles: {slug:string;category:string;title:string;summary:string;
     photo:'shipping',
     readTime:'6 min read',
     sections:[
-      {heading:'An entrepreneurial foundation in northern Nigeria',text:'When Alhaji Ibrahim Alhassan CFR founded Blacksand Oil Company Limited in Kano in 1952, his focus was straightforward: move essential fuels reliably across an expanding national economy. That commitment to supply reliability laid the groundwork for decades of disciplined reinvestment—first into an inaugural Niger Delta exploration licence in 1978, and soon after into a strategic national storage terminal in Kaduna in 1982.'},
+      {heading:'An entrepreneurial foundation in northern Nigeria',text:'When Fadil Umar founded Blacksand Oil Company Limited in Kano in 1952, his focus was straightforward: move essential fuels reliably across an expanding national economy. That commitment to supply reliability laid the groundwork for decades of disciplined reinvestment—first into an inaugural Niger Delta exploration licence in 1978, and soon after into a strategic national storage terminal in Kaduna in 1982.'},
       {heading:'Deepwater ambition and public-market rigour',text:'The 1991 listing on the Nigerian Stock Exchange ushered in a new era of institutional governance under Abdallah Alhassan. Within four years, Blacksand entered deepwater exploration with the Okiri Deep discovery. In 2004, the group launched both its Dubai trading desk and Blacksand LNG Ltd., followed in 2005 by Phase I of the Port Harcourt Petrochemical Complex—assembling the architecture of a modern integrated major.'},
       {heading:'Continental scale and dual-listing stature',text:'Over the past fifteen years, under Group CEO Samuel Esenbhalu and Chairman Anwar Alhassan, Blacksand broadened its geographic reach through landmark investments in Angola (2012), the US$6.0 billion greenfield Fujairah refining complex (2017), and WestGas Infrastructure Ghana (2023). The 2023 secondary listing on the London Stock Exchange (LSE: BLSD) reflects more than seven decades of continuous execution—rooted in Nigeria, benchmarked against the world.'},
     ],

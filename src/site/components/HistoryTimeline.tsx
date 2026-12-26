@@ -29,7 +29,7 @@ const eras = [
     start: 2020,
     end: 2024,
     title: 'Dual-listed energy corridors',
-    summary: 'Under Chairman Anwar Alhassan, Blacksand achieved a London secondary listing (LSE: BLSD), expanded West African gas infrastructure, and forged a marine logistics alliance.',
+    summary: 'With Anwar Alhassan as Chairman, Blacksand achieved a London secondary listing (LSE: BLSD), expanded West African gas infrastructure, and forged a marine logistics alliance.',
     markerY: 26,
   },
 ];

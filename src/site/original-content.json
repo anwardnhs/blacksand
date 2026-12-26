@@ -2,7 +2,7 @@
   "board": [
     {
       "name": "Anwar Alhassan",
-      "title": "Non-Executive Chairman",
+      "title": "Chairman",
       "type": "Non-Independent"
     },
     {
@@ -12,8 +12,8 @@
     },
     {
       "name": "Femi Ayodeji",
-      "title": "Group CFO & Executive Director",
-      "type": "Executive"
+      "title": "Non-Executive Director",
+      "type": "Non-Independent"
     },
     {
       "name": "Dr. Zainab Audu-Nunghe",
@@ -66,7 +66,7 @@
       "title": "Group Chief Operating Officer"
     },
     {
-      "name": "Femi Ayodeji",
+      "name": "Ms. Nneka Lawal",
       "title": "Group Chief Financial Officer"
     },
     {
@@ -102,7 +102,7 @@
     {
       "year": "1952",
       "title": "Founded in Kano",
-      "description": "Alhaji Ibrahim Alhassan CFR established Blacksand Oil Company Limited in Kano, building a regional petroleum distribution and transport enterprise."
+      "description": "Fadil Umar established Blacksand Oil Company Limited in Kano, building a regional petroleum distribution and transport enterprise."
     },
     {
       "year": "1978",
@@ -137,7 +137,7 @@
     {
       "year": "2007",
       "title": "Executive leadership transition",
-      "description": "Samuel Esenbhalu appointed Group Chief Executive Officer; Abdallah Alhassan transitioned to Non-Executive Chairman to guide long-term strategy."
+      "description": "Samuel Esenbhalu appointed Group Chief Executive Officer; Abdallah Alhassan transitioned to Chairman to guide long-term strategy."
     },
     {
       "year": "2012",
@@ -157,7 +157,7 @@
     {
       "year": "2020",
       "title": "New chairmanship & operational resilience",
-      "description": "Anwar Alhassan appointed Non-Executive Chairman during global market disruption, maintaining safe, uninterrupted energy supply across core assets."
+      "description": "Anwar Alhassan appointed Chairman during global market disruption, maintaining safe, uninterrupted energy supply across core assets."
     },
     {
       "year": "2023",
@@ -168,6 +168,11 @@
       "year": "2024",
       "title": "Strategic marine logistics alliance",
       "description": "Finalised a 45% strategic alliance with Helios Marine Logistics B.V., deepening fleet capability and commercial flexibility across sea lanes."
+    },
+    {
+      "year": "2008",
+      "title": "Strategic recapitalisation",
+      "description": "Danhassan & Co. joined the shareholder base through the recapitalisation, supporting the next phase of investment."
     }
   ]
 }

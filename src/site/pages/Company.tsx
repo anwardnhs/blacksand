@@ -17,6 +17,7 @@ export function Company() {
       <div>
         <p className="large-copy">We deliver reliable energy at industrial scale—combining upstream discipline, world-class refining, natural gas infrastructure, and global trading.</p>
         <p>Anchored by our corporate headquarters in Abuja and operations headquarters in Lagos, Blacksand operates four interdependent operating companies designed to perform across commodity cycles, strengthen regional energy security, and create enduring value for shareholders and host nations.</p>
+        <p>Danhassan &amp; Co. is among Blacksand’s major shareholders, having joined the register through the 2008 recapitalisation.</p>
         <TextLink to="/company/history">Explore our history</TextLink>
       </div>
     </section>
@@ -29,8 +30,8 @@ export function Company() {
       ].map(([label, title, path]) => <Link key={path} to={path}><span>{label}</span><h2>{title}</h2><ArrowUpRight /></Link>)}
     </section>
     <section className="company-archive"><Photo name="history" /><div>
-      <h2>Our founder</h2><p>Alhaji Ibrahim Alhassan CFR established Blacksand Oil Company Limited in Kano in 1952, laying the foundation for over seven decades of industrial stewardship.</p>
-      <TextLink to="/company/founder">Read his profile</TextLink>
+      <h2>Our founder</h2><p>Fadil Umar established Blacksand Oil Company Limited in Kano in 1952, laying the foundation for over seven decades of industrial stewardship.</p>
+      <TextLink to="/company/founder">Read the founder profile</TextLink>
     </div></section>
   </>;
 }
@@ -110,13 +111,13 @@ export function History() {
 
 export function Founder() {
   return <>
-    <PageIntro label="Founder" title={<>Alhaji Ibrahim<br /><em>Alhassan CFR.</em></>} text="Founder, Blacksand Oil Company Limited (1952)." />
+    <PageIntro label="Founder" title={<>Fadil <em>Umar.</em></>} text="Founder, Blacksand Oil Company Limited (1952)." />
     <section className="section container founder-layout">
       <div className="founder-type"><span>1952</span><p>Year established</p></div>
       <div className="prose"><h2>Foundations built in Kano</h2>
-        <p>Alhaji Ibrahim Alhassan CFR established Blacksand Oil Company Limited in Kano State in 1952, building a dependable fuel distribution and transport enterprise that served northern Nigeria’s post-war commercial growth.</p>
+        <p>Fadil Umar established Blacksand Oil Company Limited in Kano State in 1952, building a dependable fuel distribution and transport enterprise that served northern Nigeria’s post-war commercial growth.</p>
         <p>Guided by a conviction that indigenous enterprises should participate across the full energy value chain, he led the group into strategic storage infrastructure and secured its inaugural onshore exploration licence in the Niger Delta Basin in 1978.</p>
-        <p>Subsequent generations of leadership—under Abdallah Alhassan and later Chairman Anwar Alhassan alongside Group CEO Samuel Esenbhalu—carried that mandate forward into deepwater production, international refining, LNG export, and dual public-market listings.</p>
+        <p>Subsequent leaders, including Abdallah Alhassan and Group CEO Samuel Esenbhalu, carried that mandate forward into deepwater production, international refining, LNG export, and dual public-market listings. Anwar Alhassan joined as Chairman in 2020.</p>
         <TextLink to="/company/history">Explore our full history</TextLink>
       </div>
     </section>

@@ -8,7 +8,7 @@ export function getMetadata(path:string) {
  const article=articles.find(a=>path===`/perspectives/${a.slug}`);
  const priority=priorities.find(p=>path===`/sustainability/${p.slug}`);
  const utility:Record<string,{title:string;description:string}>={
-  '/company/founder':{title:'Our founder',description:'The story of Alhaji Ibrahim Alhassan CFR, founder of Blacksand Oil Company Limited in 1952.'},
+  '/company/founder':{title:'Our founder',description:'The story of Fadil Umar, founder of Blacksand Oil Company Limited in 1952.'},
   '/sitemap':{title:'Sitemap',description:'Explore the company, businesses, sustainability priorities and investor information at Blacksand Plc.'},
   '/credits':{title:'Image credits',description:'Photography credits and illustrative imagery used across the Blacksand Plc website.'},
   '/terms':{title:'Terms of use',description:'Information about using the Blacksand Plc website and its published content.'},
