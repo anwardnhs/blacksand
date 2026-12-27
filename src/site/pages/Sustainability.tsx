@@ -6,14 +6,14 @@ import { NotFound } from './Utility';
 
 export function Sustainability() {
   return <>
-    <PageIntro label="Sustainability" title={<>Stewardship<br /><em>in action.</em></>}
-      text="Our licence to operate rests on safe, lower-emission operations, environmental protection, and enduring shared value for host communities." />
+    <PageIntro label="Sustainability" title={<>Care for people<br /><em>and place.</em></>}
+      text="The way we work matters: protecting people, limiting harm to the environment and being a responsible neighbour at every operating site." />
     <section className="sustainability-approach container">
-      <div><span className="eyebrow">Our approach</span><h2>Operational discipline with long-term accountability.</h2></div>
-      <p>We integrate emissions reduction, water stewardship, process-safety barriers, and local content development directly into engineering design, capital approvals, and daily site execution across our global portfolio.</p>
+      <div><span className="eyebrow">Our approach</span><h2>Doing the work carefully, and being answerable for its effects.</h2></div>
+      <p>That means building safety checks into daily work, using water carefully, finding ways to reduce emissions and making room for local workers and suppliers.</p>
     </section>
     <section className="section container sustainability-priorities">
-      <div className="plain-heading"><h2>Core priorities</h2></div>
+      <div className="plain-heading"><h2>What matters at our sites</h2></div>
       <div className="sustainability-grid">{priorities.map(p =>
         <Link className="priority-card" to={'/sustainability/' + p.slug} key={p.slug}>
           <Photo name={p.slug === 'communities' ? 'workers' : p.slug === 'safety' ? 'fieldwork' : 'wind'} />
@@ -36,7 +36,7 @@ export function SustainabilityDetail() {
       {priority.items.map(item => <div key={item.title}><h2>{item.title}</h2><p>{item.body}</p></div>)}
     </section>
     <section className="section soft-section"><div className="container split-copy">
-      <h2>Site &amp; community enquiries</h2><div><p>For questions relating to a specific operating asset or community programme, please include the operating company and location in your enquiry.</p>
+      <h2>Site &amp; community enquiries</h2><div><p>If your question concerns a particular site or community programme, tell us which business and location you mean.</p>
       <TextLink to="/contact?topic=sustainability">Contact the team</TextLink></div>
     </div></section>
     <NextPage to="/sustainability" title="Sustainability priorities" link="All priorities" />

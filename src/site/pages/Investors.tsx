@@ -24,7 +24,7 @@ export function Investors() {
       <div className="breadcrumb"><Link to="/">Home</Link><span aria-hidden="true">/</span><span>Investors</span></div>
       <div className="investor-intro-grid">
         <div><h1>Investor <em>relations.</em></h1>
-          <p>Delivering resilient returns through integrated cash flows, disciplined capital allocation, and transparent governance across Lagos and London (LSE: BLSD).</p></div>
+          <p>Results, reports and company information for shareholders and analysts. Blacksand is listed in Lagos and London (LSE: BLSD).</p></div>
         <div className="investor-brand"><Brand /><span>Investor centre</span></div>
       </div>
     </section>
@@ -36,9 +36,9 @@ export function Investors() {
     </section>
     <section className="container investor-link-list">
       {[
-        ['Financial performance', 'Examine group revenue, EBITDA, net income, and asset base in naira and US dollars.', '/investors/financials'],
-        ['Reports & resources', 'Access downloadable FY2026 financial datasets or request statutory reports and filings.', '/investors/reports'],
-        ['Corporate governance', 'Review Board composition, independent oversight, and enterprise risk frameworks.', '/company/governance'],
+        ['Financial performance', 'See group revenue, earnings and assets, reported in naira and US dollars.', '/investors/financials'],
+        ['Reports & resources', 'Download the latest financial snapshot or contact us to request reports and filings.', '/investors/reports'],
+        ['Corporate governance', 'Meet the Board and see how it oversees the company.', '/company/governance'],
       ].map(([title, text, route]) => <Link key={route} to={route}><div><h2>{title}</h2><p>{text}</p></div><ArrowUpRight size={24} /></Link>)}
     </section>
     <NextPage title="Investor enquiries" to="/contact?topic=investors" link="Contact the team" />
@@ -49,7 +49,7 @@ export function Financials() {
   const maximum = Math.max(...financials.slice(0, 3).map(item => item.nairaTrillions));
   return <>
     <PageIntro label="Financial performance" title={<>Financial <em>performance.</em></>}
-      text={'Consolidated FY' + financialYear + ' highlights reflecting revenue scale, operating earnings, and balance-sheet strength.'} />
+      text={'Group FY' + financialYear + ' highlights reflecting revenue scale, operating earnings, and balance-sheet strength.'} />
     <section className="section container investor-highlights">
       <div className="financial-heading"><h2>Financial highlights</h2><span>FY{financialYear}</span></div>
       <FinancialMetrics />
@@ -73,7 +73,7 @@ export function Financials() {
 export function Reports() {
   return <>
     <PageIntro label="Reports & resources" title={<>Investor <em>resources.</em></>}
-      text="Structured financial datasets and institutional documentation supporting shareholder and analyst review." />
+      text="Financial information and company documents for shareholders and analysts." />
     <section className="section container">
       <div className="download-row"><FileText size={30} /><div><h2>FY{financialYear} financial snapshot</h2><p>Consolidated revenue, EBITDA, net income, and total assets in NGN and USD · CSV</p></div>
         <a className="button button-dark" href="/documents/financial-snapshot-fy2026.csv" download>Download <Download size={20} /></a>

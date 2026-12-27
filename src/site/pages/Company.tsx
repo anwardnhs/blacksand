@@ -9,14 +9,14 @@ import { HistoryTimeline } from '../components/HistoryTimeline';
 
 export function Company() {
   return <>
-    <PageIntro label="Company" title={<>From Kano to<br /><em>global energy corridors.</em></>}
-      text="Founded in 1952 as a regional fuel distributor, Blacksand Plc has evolved into a dual-listed, integrated energy company spanning Africa, the Middle East, Europe, and Asia." />
+    <PageIntro label="Company" title={<>From Kano to<br /><em>global markets.</em></>}
+      text="Blacksand began in Kano in 1952 as a fuel distribution business. It now produces and processes energy, supplies customers and trades across Africa, the Middle East, Europe and Asia." />
     <div className="company-cover"><Photo name="workers" eager /><span>Operations &amp; engineering teams</span></div>
     <section className="section container company-story">
-      <h2>An integrated<br /><em>energy mandate.</em></h2>
+      <h2>Energy at<br /><em>every stage.</em></h2>
       <div>
-        <p className="large-copy">We deliver reliable energy at industrial scale—combining upstream discipline, world-class refining, natural gas infrastructure, and global trading.</p>
-        <p>Anchored by our corporate headquarters in Abuja and operations headquarters in Lagos, Blacksand operates four interdependent operating companies designed to perform across commodity cycles, strengthen regional energy security, and create enduring value for shareholders and host nations.</p>
+        <p className="large-copy">We work across the energy journey: producing oil and gas, refining fuels, moving gas, supplying customers and trading products around the world.</p>
+        <p>Our corporate headquarters is in Abuja and our operations headquarters are in Lagos. Four operating businesses work across production, refining, gas and power, and trading and shipping.</p>
         <TextLink to="/company/history">Explore our history</TextLink>
       </div>
     </section>
@@ -29,7 +29,7 @@ export function Company() {
       ].map(([label, title, path]) => <Link key={path} to={path}><span>{label}</span><h2>{title}</h2><ArrowUpRight /></Link>)}
     </section>
     <section className="company-archive"><Photo name="history" /><div>
-      <h2>Our founder</h2><p>Fadil Umar established Blacksand Oil Company Limited in Kano in 1952, laying the foundation for over seven decades of industrial stewardship.</p>
+      <h2>Our founder</h2><p>Fadil Umar started Blacksand Oil Company Limited in Kano in 1952, building a fuel distribution and transport business that grew with Nigeria.</p>
       <TextLink to="/company/founder">Read the founder profile</TextLink>
     </div></section>
   </>;
@@ -51,7 +51,7 @@ export function Leadership() {
   const lead = people[0];
   return <>
     <PageIntro label="Leadership" title={<>Board &amp; <em>executive team.</em></>}
-      text="The directors providing independent oversight and the executive leaders accountable for safe, disciplined operational delivery across the group." />
+      text="Meet the directors who oversee the company and the executives responsible for its businesses." />
     <section className="container leadership-section">
       <div className="segmented" aria-label="Leadership group">
         {[['board', 'Board of directors'], ['executive', 'Executive team']].map(([key, label]) =>
@@ -84,21 +84,21 @@ export function Leadership() {
 
 export function Governance() {
   return <>
-    <PageIntro label="Governance" title={<>Board oversight &amp; <em>institutional rigour.</em></>}
-      text="Our governance architecture connects executive accountability directly to an independent, experienced Board benchmarked against dual-listing standards in Lagos and London." />
+    <PageIntro label="Governance" title={<>Board oversight &amp; <em>accountability.</em></>}
+      text="The Board reviews major decisions, financial reporting, business risks and the company’s responsibilities to shareholders and the communities where it operates." />
     <section className="governance-statement container">
-      <h2>Mandate &amp; oversight</h2>
-      <p>Clear delegations of authority link capital allocation, operating risk, and ethical conduct to Board scrutiny. Directors evaluate major investments, reserve resilience, audit assurance, and non-financial performance with long-term shareholder and host-nation stewardship in mind.</p>
+      <h2>Board responsibilities</h2>
+      <p>The Board reviews large investments, business risks, financial controls and performance. Its committees provide closer oversight of audit, governance and safety.</p>
     </section>
     <section className="container governance-rows">
       {[
-        ['Strategy & capital discipline', 'The Board approves long-range corporate strategy, portfolio allocation, major capital expenditures, and dividend frameworks to safeguard returns across commodity cycles.'],
-        ['Risk, audit & assurance', 'Enterprise risk management, internal controls, financial reporting integrity, and external audit independence are overseen through defined committee charters and direct reporting lines.'],
-        ['HSE, ethics & stakeholder trust', 'Process safety metrics, emissions performance, anti-bribery compliance, and host-community outcomes inform the Board’s continuous assessment of executive delivery.'],
+        ['Company plans & investments', 'The Board reviews the company’s plans, major investments and approach to returns over time.'],
+        ['Financial controls & business risks', 'Audit and risk committees review financial reporting, controls and the main risks facing the business.'],
+        ['Safety, integrity & communities', 'The Board also reviews safety, emissions, ethical conduct and the company’s relationships with host communities.'],
       ].map(([title, body]) => <div key={title}><h2>{title}</h2><p>{body}</p></div>)}
     </section>
     <section className="section container split-copy"><h2>Board of directors</h2><div>
-      <p>Review the profiles and mandates of the independent, non-executive, and executive directors serving on the Blacksand Plc Board.</p><TextLink to="/company/leadership">View the board</TextLink>
+      <p>Review the profiles and mandates of the independent and executive directors serving on the Blacksand Plc Board.</p><TextLink to="/company/leadership">View the board</TextLink>
     </div></section>
     <NextPage to="/contact?topic=investors" title="Governance enquiries" link="Contact the team" />
   </>;
@@ -115,7 +115,7 @@ export function Founder() {
       <div className="founder-type"><span>1952</span><p>Year established</p></div>
       <div className="prose"><h2>Foundations built in Kano</h2>
         <p>Fadil Umar established Blacksand Oil Company Limited in Kano State in 1952, building a dependable fuel distribution and transport enterprise that served northern Nigeria’s post-war commercial growth.</p>
-        <p>Guided by a conviction that indigenous enterprises should participate across the full energy value chain, he led the group into strategic storage infrastructure and secured its inaugural onshore exploration licence in the Niger Delta Basin in 1978.</p>
+        <p>Guided by a conviction that indigenous enterprises should participate across the energy business, he led the group into strategic storage infrastructure and secured its inaugural onshore exploration licence in the Niger Delta Basin in 1978.</p>
         <p>Subsequent leaders, including Bashir Danladi and Group CEO Samuel Esenbhalu, carried that mandate forward into deepwater production, international refining, LNG export, and dual public-market listings. Anwar Alhassan joined as Chairman in 2020.</p>
         <TextLink to="/company/history">Explore our full history</TextLink>
       </div>

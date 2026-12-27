@@ -8,7 +8,7 @@ export function Perspectives() {
   const category = params.get('category') || 'All';
   const items = category === 'All' ? articles : articles.filter(article => article.category === category);
   return <>
-    <PageIntro label="Perspectives" title="Perspectives" text="Editorial briefings on integrated energy systems, operational stewardship, and the milestones shaping Blacksand Plc." />
+    <PageIntro label="Perspectives" title="Perspectives" text="Stories about the people, places and decisions behind Blacksand’s work." />
     <section className="section container">
       <div className="filter-row">
         <div className="segmented" aria-label="Filter perspectives">{['All', 'Energy', 'Responsibility', 'Company'].map(c =>

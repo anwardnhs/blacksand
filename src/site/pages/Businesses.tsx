@@ -12,7 +12,7 @@ const sectors: Record<string, string> = {
 export function Businesses() {
   return <>
     <PageIntro label="Businesses" title={<>The Blacksand <em>portfolio.</em></>}
-      text="Four integrated operating companies spanning upstream production, refining and petrochemicals, retail mobility, LNG and power infrastructure, and global maritime trading." />
+      text="From producing oil and gas to refining fuel, supplying customers and shipping products, four businesses handle different parts of the energy journey." />
     <div className="business-chapters">{businesses.map((business, i) =>
       <section className={'business-chapter chapter-' + i} key={business.slug}>
         <Photo name={business.photo} />
@@ -55,14 +55,14 @@ export function BusinessDetail() {
       <div>
         <span className="eyebrow">Retail &amp; mobility</span>
         <h2>Blacksand Flow Limited</h2>
-        <p>As the retail and mobility arm of Blacksand Refining &amp; Petrochemicals, Blacksand Flow Limited connects our refining complexes directly to everyday motorists, commercial fleets, and industrial operators. Its offering spans quality-assured transport fuels, high-performance lubricants, forecourt services, and future-ready mobility infrastructure built around safety and consistent supply.</p>
+        <p>Blacksand Flow brings fuel and lubricants from our refining business to service stations, transport fleets and industrial customers. Its teams focus on product quality, safe forecourts and dependable supply.</p>
         <TextLink to="/contact?topic=commercial">Commercial &amp; retail enquiries</TextLink>
       </div>
     </section>}
     <section className="business-responsibility">
       <Photo name={business.slug === 'gas-power' ? 'power' : 'fieldwork'} />
-      <div><h2>Operating priorities</h2><p>Every asset operates under group-wide standards for process safety, emissions management, asset integrity, and transparent host-community partnership.</p>
-        <TextLink to="/sustainability">Sustainability framework</TextLink>
+      <div><h2>How we work</h2><p>At every site, the priorities are straightforward: protect people, keep equipment in good order, reduce emissions and work constructively with nearby communities.</p>
+        <TextLink to="/sustainability">Our approach</TextLink>
       </div>
     </section>
     <NextPage title={next.name} to={'/businesses/' + next.slug} link="Next company" />

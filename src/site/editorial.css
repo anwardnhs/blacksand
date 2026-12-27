@@ -399,3 +399,15 @@ p { font-size: var(--bs-body); line-height: 1.65; }
   .financial-bars>div{grid-template-columns:1fr auto;gap:8px 14px}
   .financial-bars .bar-track{grid-column:1/-1;grid-row:2}
 }
+
+/* Transparent while an image hero is behind the header; solid after the first scroll. */
+.header-wrap.header-over-image .header{background:linear-gradient(180deg,rgba(17,23,20,.72),rgba(17,23,20,.08));border-color:transparent;color:#f7f7f2;backdrop-filter:none;transition:background .25s,color .25s;}
+.header-wrap.header-over-image .brand img{filter:brightness(0) invert(1)}
+.header-wrap.header-over-image .nav-trigger:after{background:#f7f7f2}
+.header-wrap.header-over-image .header-contact{border-color:#f7f7f2;color:#f7f7f2}
+.header-wrap.header-over-image .header .icon-button{color:#f7f7f2}
+.header-wrap.header-scrolled .header{background:rgba(247,247,242,.98);border-color:#22272524;color:var(--ink);backdrop-filter:blur(16px);}
+.header-wrap.header-scrolled .brand img{filter:brightness(0)}
+.header-wrap.header-scrolled .nav-trigger:after{background:var(--ink)}
+.header-wrap.header-scrolled .header-contact{border-color:var(--ink);color:var(--ink)}
+.header-wrap.header-scrolled .header .icon-button{color:var(--ink)}
