@@ -199,7 +199,7 @@ const milestones: Milestone[] = [
   { year: '2019', title: 'Corporate Rebranding', description: 'Name officially changed to Blacksand Plc., reflecting its multinational holding structure.' },
   { year: '2020', title: 'Globalization Era', description: 'Anwar Alhassan appointed Chairman. Company successfully navigated COVID-19.' },
   { year: '2023', title: 'Global Listing & Gas Expansion', description: 'Achieved landmark secondary listing on the London Stock Exchange (LSE: BLSD). Acquired 60% stake in WestGas Infrastructure Ghana Ltd.' },
-  { year: '2024', title: 'Logistics Alliance', description: 'Finalized the 45% strategic alliance with Helios Marine Logistics B.V.' },
+  { year: '2024', title: 'RIMCO Partnership', description: 'Formed a partnership with RIMCO Limited to support marine logistics and cargo deliveries.' },
 ];
 
 const subsidiaries: Subsidiary[] = [

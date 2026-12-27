@@ -129,7 +129,7 @@ export const businesses: { slug: string; number: string; name: string; short: st
     ],
     paragraphs: [
       'Blacksand Global Trading arranges the sale and delivery of crude oil, fuels, petrochemicals and LNG. From Dubai, with colleagues in London and Singapore, the team connects production with refineries, utilities and other customers.',
-      'An 18-vessel fleet and a partnership with Helios Marine Logistics help move cargoes and plan deliveries. The trading team works closely with production and refining colleagues as shipping and market conditions change.',
+      'An 18-vessel fleet and a partnership with RIMCO Limited help move cargoes and plan deliveries. The trading team works closely with production and refining colleagues as shipping and market conditions change.',
     ],
   },
 ];
