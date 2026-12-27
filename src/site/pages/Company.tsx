@@ -28,10 +28,6 @@ export function Company() {
         ['Footprint', 'Global operating presence', '/company/global-presence'],
       ].map(([label, title, path]) => <Link key={path} to={path}><span>{label}</span><h2>{title}</h2><ArrowUpRight /></Link>)}
     </section>
-    <section className="company-archive"><Photo name="history" /><div>
-      <h2>Our founder</h2><p>Fadil Umar started Blacksand Oil Company Limited in Kano in 1952, building a fuel distribution and transport business that grew with Nigeria.</p>
-      <TextLink to="/company/founder">Read the founder profile</TextLink>
-    </div></section>
   </>;
 }
 

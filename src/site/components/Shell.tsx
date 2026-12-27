@@ -12,6 +12,7 @@ export function Header() {
   const [query, setQuery] = useState('');
   const [scrolled, setScrolled] = useState(false);
   const [overImageHero, setOverImageHero] = useState(false);
+  const [hasImageHero, setHasImageHero] = useState(false);
   const search = useRef<HTMLDialogElement>(null);
   const header = useRef<HTMLElement>(null);
   const location = useLocation();
@@ -24,6 +25,7 @@ export function Header() {
       const hero = document.querySelector<HTMLElement>('.home-hero, .subsidiary-hero, .history-hero');
       const isScrolled = window.scrollY > 24;
       setScrolled(isScrolled);
+      setHasImageHero(Boolean(hero));
       if (!headerElement || !hero || isScrolled) { setOverImageHero(false); return; }
       const heroBounds = hero.getBoundingClientRect();
       const headerBounds = headerElement.getBoundingClientRect();
@@ -44,7 +46,7 @@ export function Header() {
   function submit(event: FormEvent) { event.preventDefault(); if (results[0]) { search.current?.close(); navigate(results[0].path); } }
   function showSearch() { setOpen(null); setQuery(''); search.current?.showModal(); }
   return <>
-    <header className={`header-wrap${overImageHero && !scrolled ? ' header-over-image' : ''}${scrolled ? ' header-scrolled' : ''}`} ref={header} onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setOpen(null); }}>
+    <header className={`header-wrap${overImageHero && !scrolled ? ' header-over-image' : ''}${scrolled ? ' header-scrolled' : ''}${!hasImageHero ? ' header-standard' : ''}`} ref={header} onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setOpen(null); }}>
       <div className="header"><Brand /><nav aria-label="Main navigation" className="desktop-nav">{navigation.map(group => <div className="nav-group" key={group.label}><button className={`nav-trigger ${location.pathname.startsWith(group.path) ? 'active' : ''}`} onClick={() => setOpen(open === group.label ? null : group.label)} aria-expanded={open === group.label} aria-controls={`nav-${group.label.toLowerCase()}`}>{group.label}<ChevronDown size={12} /></button></div>)}</nav><div className="header-actions"><button className="icon-button search-button" onClick={showSearch} aria-label="Search website"><Search size={19} /></button><Link className="header-contact" to="/contact">Contact <ArrowUpRight size={16} /></Link><button className="icon-button mobile-toggle" onClick={() => setMobile(!mobile)} aria-expanded={mobile} aria-controls="mobile-navigation" aria-label={mobile ? 'Close navigation' : 'Open navigation'}>{mobile ? <X /> : <Menu />}</button></div></div>
       {open && <div className="mega-menu" id={`nav-${open.toLowerCase()}`}><div className="mega-intro"><h2>{open}</h2></div><div className="mega-links">{navigation.find(g => g.label === open)?.children.map(([label, path]) => <NavLink to={path} key={path} end>{label}<ArrowUpRight size={17} /></NavLink>)}</div></div>}
       {mobile && <nav id="mobile-navigation" className="mobile-navigation" aria-label="Mobile navigation">{navigation.map(group => <details key={group.label}><summary>{group.label}<ChevronDown size={18} /></summary><div>{group.children.map(([label,path])=><Link key={path} to={path}>{label}<ArrowUpRight size={16} /></Link>)}</div></details>)}<Link to="/careers">Careers <ArrowUpRight size={16} /></Link><Link to="/contact">Contact us <ArrowUpRight size={16} /></Link></nav>}
