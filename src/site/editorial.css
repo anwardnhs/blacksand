@@ -304,8 +304,8 @@ th,td{font-size:18px;padding:26px 20px}thead th{font-size:15px}
 
 /* Type scale and page layouts */
 :root {
-  --bs-hero: clamp(54px, 7.2vw, 96px);
-  --bs-h1: clamp(38px, 4.6vw, 64px);
+  --bs-hero: clamp(48px, 6vw, 78px);
+  --bs-h1: clamp(36px, 4vw, 56px);
   --bs-h2: clamp(28px, 3.05vw, 44px);
   --bs-h3: clamp(20px, 1.75vw, 26px);
   --bs-small-heading: clamp(18px, 1.6vw, 24px);
@@ -352,6 +352,70 @@ p { font-size: var(--bs-body); line-height: 1.65; }
   .sustainability-cover-copy { padding-top: 24px; }
   .profile-inner > .portrait { height: min(40svh, 320px); }
   .profile-copy { padding: 24px; }
+}
+
+/* Company and business pages use a compact split hero with room for the story. */
+.company-hero {
+  display: grid;
+  grid-template-columns: 1.08fr .92fr;
+  align-items: stretch;
+  height: clamp(430px, 42vw, 560px);
+  margin: 16px 28px 0;
+  background: #e8ebdf;
+}
+.company-hero > .photo { height: 100%; min-height: 0; }
+.company-hero-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: clamp(34px, 5vw, 76px);
+}
+.company-hero-copy .eyebrow { margin-bottom: 20px; }
+.company-hero-copy h1 { max-width: 560px; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.04; }
+.company-hero-copy p { max-width: 520px; margin-top: 22px; font-size: var(--bs-body); }
+.subsidiary-hero {
+  display: grid;
+  grid-template-columns: 1.08fr .92fr;
+  align-items: stretch;
+  height: clamp(430px, 42vw, 560px);
+  margin: 16px 28px 0;
+  background: #e8ebdf;
+  color: var(--ink);
+}
+.subsidiary-hero > .photo { position: static; height: 100%; min-height: 0; z-index: auto; }
+.subsidiary-shade { display: none; }
+.subsidiary-copy {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: clamp(34px, 5vw, 76px);
+}
+.subsidiary-copy .back-link {
+  position: static;
+  margin-bottom: auto;
+  border-color: var(--line);
+  padding-bottom: 8px;
+}
+.subsidiary-copy .sector-label { margin-bottom: 16px; font-size: 14px; }
+.subsidiary-copy h1 { max-width: 620px; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.04; }
+.subsidiary-copy .back-link + .sector-label { margin-top: auto; }
+@media (max-width: 700px) {
+  .company-hero, .subsidiary-hero {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    margin: 10px 10px 0;
+  }
+  .company-hero > .photo, .subsidiary-hero > .photo { height: clamp(240px, 68vw, 360px); flex: none; }
+  .company-hero-copy, .subsidiary-copy { min-height: 260px; padding: 30px 24px 36px; }
+  .company-hero-copy .eyebrow { margin-bottom: 14px; }
+  .company-hero-copy h1, .subsidiary-copy h1 { font-size: clamp(36px, 10vw, 48px); }
+  .company-hero-copy p { margin-top: 16px; }
+  .subsidiary-copy .back-link { margin-bottom: 34px; }
+  .subsidiary-copy .back-link + .sector-label { margin-top: 0; }
 }
 
 /* Investor overview and sustainability approach */

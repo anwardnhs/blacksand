@@ -34,8 +34,9 @@ export function BusinessDetail() {
   const next = businesses[(businesses.indexOf(business) + 1) % businesses.length];
   return <>
     <section className="subsidiary-hero">
-      <Photo name={business.photo} eager /><div className="subsidiary-shade" />
-      <div className="container"><Link to="/businesses" className="back-link">All businesses</Link>
+      <Photo name={business.photo} eager />
+      <div className="subsidiary-copy">
+        <Link to="/businesses" className="back-link">All businesses</Link>
         <span className="sector-label">{sectors[business.slug]}</span><h1>{business.name}</h1>
       </div>
     </section>

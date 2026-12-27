@@ -9,9 +9,14 @@ import { HistoryTimeline } from '../components/HistoryTimeline';
 
 export function Company() {
   return <>
-    <PageIntro label="Company" title={<>From Kano to<br /><em>global markets.</em></>}
-      text="Blacksand began in Kano in 1952 as a fuel distribution business. It now produces and processes energy, supplies customers and trades across Africa, the Middle East, Europe and Asia." />
-    <div className="company-cover"><Photo name="workers" eager /><span>Operations &amp; engineering teams</span></div>
+    <section className="company-cover company-hero">
+      <Photo name="workers" eager />
+      <div className="company-hero-copy">
+        <span className="eyebrow">Company</span>
+        <h1>From Kano to <em>global markets.</em></h1>
+        <p>Blacksand began in Kano in 1952 as a fuel distribution business. Today, its businesses produce and process energy, supply customers and trade across Africa and beyond.</p>
+      </div>
+    </section>
     <section className="section container company-story">
       <h2>Energy at<br /><em>every stage.</em></h2>
       <div>

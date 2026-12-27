@@ -22,7 +22,7 @@ export function Header() {
   useEffect(() => {
     const updateHeader = () => {
       const headerElement = header.current;
-      const hero = document.querySelector<HTMLElement>('.home-hero, .subsidiary-hero, .history-hero');
+      const hero = document.querySelector<HTMLElement>('.home-hero, .history-hero');
       const isScrolled = window.scrollY > 24;
       setScrolled(isScrolled);
       setHasImageHero(Boolean(hero));
