@@ -409,5 +409,5 @@ p { font-size: var(--bs-body); line-height: 1.65; }
 .header-wrap.header-scrolled .header{background:rgba(247,247,242,.98);border-color:#22272524;color:var(--ink);backdrop-filter:blur(16px);}
 .header-wrap.header-scrolled .brand img{filter:brightness(0)}
 .header-wrap.header-scrolled .nav-trigger:after{background:var(--ink)}
-.header-wrap.header-scrolled .header-contact{border-color:var(--ink);color:var(--ink)}
+.header-wrap.header-scrolled .header-contact{border-color:var(--ink);background:var(--ink);color:var(--paper)}
 .header-wrap.header-scrolled .header .icon-button{color:var(--ink)}
