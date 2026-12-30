@@ -5,11 +5,11 @@ export const portraitNames: Record<string, string> = {
   'Femi Ayodeji': 'femi',
   'Dr. Zainab Audu-Nunghe': 'amina',
   'Chief Akintiola Adetokunbo, OFR': 'Gemini_Generated_Image_h8mr16h8mr16h8mr',
-  'Sir Harry Johnson': 'chidi',
+  'Emmanuel Nduka': 'chidi',
   'Dr. Catherine Cole': 'Gemini_Generated_Image_8ra01z8ra01z8ra0',
   'Professor Effiong Bassey': 'Gemini_Generated_Image_6vbret6vbret6vbr',
   'Dame Patricia Okoro': 'adenike',
-  'Sheikh Khalid Bin Rashid Al-Thani II': 'sheikh-al-thani',
+  'Sheikh Khalid Bin Rashid Al-Thani': 'sheikh-al-thani',
   'Mrs. Fatima Bello-Gwarzo': 'Gemini_Generated_Image_g5iabg5iabg5iabg',
   'Engr. Abdullahi Inuwa': 'babatunde',
   'Chinedu Eze': 'Gemini_Generated_Image_bhntzdbhntzdbhnt',
@@ -23,7 +23,7 @@ export const portraitNames: Record<string, string> = {
 
 const profiles: Record<string, string[]> = {
   'Ms. Nneka Lawal': [
-    'Nneka Lawal serves as Group Chief Financial Officer, overseeing financial reporting, treasury and capital planning.',
+    'Nneka Lawal serves as Chief Financial Officer, overseeing financial reporting, treasury and capital planning.',
     'She works with operating company finance teams on funding priorities and financial performance.',
   ],
   'Anwar Alhassan': [
@@ -46,8 +46,8 @@ const profiles: Record<string, string[]> = {
     'Chief Akintiola Adetokunbo, OFR, is an Independent Director with deep specialisation in corporate governance, institutional ethics, and regulatory frameworks across public-market enterprises.',
     'He oversees board committee effectiveness, director fiduciary standards, and the continuous alignment of Blacksand’s governance charter with international best practice.',
   ],
-  'Sir Harry Johnson': [
-    'Sir Harry Johnson serves as Independent Director with primary focus on finance, audit, and internal control assurance across multi-jurisdictional energy operations.',
+  'Emmanuel Nduka': [
+    'Emmanuel Nduka serves as Independent Director with primary focus on finance, audit, and internal control assurance across multi-jurisdictional energy operations.',
     'He brings rigorous oversight to financial reporting integrity, external audit independence, enterprise risk frameworks, and capital-market disclosure standards.',
   ],
   'Dr. Catherine Cole': [
@@ -62,8 +62,8 @@ const profiles: Record<string, string[]> = {
     'Dame Patricia Okoro is an Independent Director contributing broad commercial judgment, stakeholder oversight, and operational governance experience.',
     'Her board mandate encompasses evaluating management execution, strengthening institutional accountability, and safeguarding long-term value creation for shareholders and host nations.',
   ],
-  'Sheikh Khalid Bin Rashid Al-Thani II': [
-    'Sheikh Khalid Bin Rashid Al-Thani II is Chief Executive Officer of Dunecrest Energy Investments, a UAE-based investment house specialising in strategic energy and industrial infrastructure.',
+  'Sheikh Khalid Bin Rashid Al-Thani': [
+    'Sheikh Khalid Bin Rashid Al-Thani is Chief Executive Officer of Ruwais Energy Investments, a UAE-based investment house specialising in strategic energy and industrial infrastructure.',
     'As a Non-Executive Director of Blacksand Plc, he brings an international institutional investor’s perspective to cross-border capital allocation, Gulf-Africa commercial corridors, and joint-venture governance.',
   ],
   'Mrs. Fatima Bello-Gwarzo': [

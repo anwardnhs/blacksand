@@ -18,7 +18,7 @@ export default function Home() {
     </section>
     <section id="introduction" className="section container home-statement">
       <div><h2>Rooted in <em>Nigeria.</em></h2></div>
-      <div><p>Blacksand began in Kano as a fuel distributor. Today, our work spans energy production, refining, gas, retail supply and shipping.</p><TextLink to="/company">About Blacksand</TextLink></div>
+      <div><p>Blacksand is a global energy company defining, gas, retail supply and shipping.</p><TextLink to="/company">About Blacksand</TextLink></div>
     </section>
     <section className="home-businesses container">
       <div className="plain-heading"><h2>The work we do</h2><TextLink to="/businesses">View the portfolio</TextLink></div>

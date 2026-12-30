@@ -13,15 +13,15 @@ export function Company() {
       <Photo name="workers" eager />
       <div className="company-hero-copy">
         <span className="eyebrow">Company</span>
-        <h1>From Kano to <em>global markets.</em></h1>
-        <p>Blacksand began in Kano in 1952 as a fuel distribution business. Today, its businesses produce and process energy, supply customers and trade across Africa and beyond.</p>
+        <h1>Global Energy Leader</h1>
+        <p>Our story is one of growth, innovation, and commitment to excellence. From our humble beginnings in Northern Nigeria to our current presence in global markets, we have consistently delivered value to our stakeholders.</p>
       </div>
     </section>
     <section className="section container company-story">
       <h2>Energy at<br /><em>every stage.</em></h2>
       <div>
         <p className="large-copy">We work across the energy journey: producing oil and gas, refining fuels, moving gas, supplying customers and trading products around the world.</p>
-        <p>Our corporate headquarters is in Abuja and our operations headquarters are in Lagos. Four operating businesses work across production, refining, gas and power, and trading and shipping.</p>
+        <p>Our global presence allows us to serve customers in over 50 countries, ensuring a reliable supply of energy solutions.</p>
         <TextLink to="/company/history">Explore our history</TextLink>
       </div>
     </section>
@@ -51,8 +51,8 @@ export function Leadership() {
   useEffect(() => { if (selected) dialog.current?.showModal(); }, [selected]);
   const lead = people[0];
   return <>
-    <PageIntro label="Leadership" title={<>Board &amp; <em>executive team.</em></>}
-      text="Meet the directors who oversee the company and the executives responsible for its businesses." />
+    <PageIntro label="Leadership" title={<>Board &amp; executive team. </>}
+      text="Blacksand is led by a diverse group of experienced professionals who bring deep expertise in energy, finance, and governance. " />
     <section className="container leadership-section">
       <div className="segmented" aria-label="Leadership group">
         {[['board', 'Board of directors'], ['executive', 'Executive team']].map(([key, label]) =>
@@ -114,7 +114,7 @@ export function Founder() {
     <PageIntro label="Founder" title={<>Fadil <em>Umar.</em></>} text="Founder, Blacksand Oil Company Limited (1952)." />
     <section className="section container founder-layout">
       <div className="founder-type"><span>1952</span><p>Year established</p></div>
-      <div className="prose"><h2>Foundations built in Kano</h2>
+      <div className="prose"><h2>Founding Story</h2>
         <p>Fadil Umar established Blacksand Oil Company Limited in Kano State in 1952, building a dependable fuel distribution and transport enterprise that served northern Nigeria’s post-war commercial growth.</p>
         <p>Guided by a conviction that indigenous enterprises should participate across the energy business, he led the group into strategic storage infrastructure and secured its inaugural onshore exploration licence in the Niger Delta Basin in 1978.</p>
         <p>Subsequent leaders, including Bashir Danladi and Group CEO Samuel Esenbhalu, carried that mandate forward into deepwater production, international refining, LNG export, and dual public-market listings. Anwar Alhassan joined as Chairman in 2020.</p>
