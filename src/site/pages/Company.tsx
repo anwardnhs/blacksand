@@ -21,7 +21,7 @@ export function Company() {
       <h2>Energy at<br /><em>every stage.</em></h2>
       <div>
         <p className="large-copy">We work across the energy journey: producing oil and gas, refining fuels, moving gas, supplying customers and trading products around the world.</p>
-        <p>Our global presence allows us to serve customers in over 50 countries, ensuring a reliable supply of energy solutions.</p>
+        <p>We operate in 15 countries and serve customers in over 50, ensuring a reliable supply of energy solutions.</p>
         <TextLink to="/company/history">Explore our history</TextLink>
       </div>
     </section>
@@ -93,9 +93,10 @@ export function Governance() {
     </section>
     <section className="container governance-rows">
       {[
-        ['Company plans & investments', 'The Board reviews the company’s plans, major investments and approach to returns over time.'],
-        ['Financial controls & business risks', 'Audit and risk committees review financial reporting, controls and the main risks facing the business.'],
-        ['Safety, integrity & communities', 'The Board also reviews safety, emissions, ethical conduct and the company’s relationships with host communities.'],
+        ['Audit & Risk Committee', 'Chair: Emmanuel Nduka. Members: Femi Ayodeji and Professor Effiong Bassey. The committee reviews financial reporting, internal controls, external audit and the main risks facing the business.'],
+        ['Governance & Nominations Committee', 'Chair: Chief Akintiola Adetokunbo, OFR. Members: Dame Patricia Okoro and Mrs. Fatima Bello-Gwarzo. The committee oversees board composition, succession and governance standards.'],
+        ['HSE & Sustainability Committee', 'Chair: Dr. Catherine Cole. Members: Professor Effiong Bassey and Sheikh Khalid Bin Rashid Al-Thani. The committee reviews process safety, emissions, ethical conduct and relationships with host communities.'],
+        ['Remuneration Committee', 'Chair: Dame Patricia Okoro. Members: Chief Akintiola Adetokunbo, OFR, and Emmanuel Nduka. The committee oversees executive pay and its link to safety and long-term performance.'],
       ].map(([title, body]) => <div key={title}><h2>{title}</h2><p>{body}</p></div>)}
     </section>
     <section className="section container split-copy"><h2>Board of directors</h2><div>
@@ -117,7 +118,7 @@ export function Founder() {
       <div className="prose"><h2>Founding Story</h2>
         <p>Fadil Umar established Blacksand Oil Company Limited in Kano State in 1952, building a dependable fuel distribution and transport enterprise that served northern Nigeria’s post-war commercial growth.</p>
         <p>Guided by a conviction that indigenous enterprises should participate across the energy business, he led the group into strategic storage infrastructure and secured its inaugural onshore exploration licence in the Niger Delta Basin in 1978.</p>
-        <p>Subsequent leaders, including Bashir Danladi and Group CEO Samuel Esenbhalu, carried that mandate forward into deepwater production, international refining, LNG export, and dual public-market listings. Anwar Alhassan joined as Chairman in 2020.</p>
+        <p>Subsequent leaders, including Bashir Danladi and CEO Samuel Esenbhalu, carried that mandate forward into deepwater production, international refining, LNG export, and dual public-market listings. Dr. Zainab Audu-Nunghe, previously Lead Independent Director, became Chairman in 2020.</p>
         <TextLink to="/company/history">Explore our full history</TextLink>
       </div>
     </section>

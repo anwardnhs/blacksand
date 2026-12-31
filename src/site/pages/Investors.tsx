@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Download, FileText } from 'lucide-react';
-import { financials, financialYear, nairaPerUsd } from '../content';
+import { financials, financialYear, nairaPerUsd, shareholders } from '../content';
 import { Brand } from '../components/Shell';
 import { PageIntro, TextLink, NextPage } from '../components/UI';
 
@@ -33,6 +33,15 @@ export function Investors() {
       <FinancialMetrics />
       <CurrencyNote />
       <TextLink to="/investors/financials">Financial performance</TextLink>
+    </section>
+    <section className="section container" id="shareholders">
+      <div className="financial-heading"><h2>Major shareholders</h2><span>Share register</span></div>
+      <p>Blacksand Plc is an independent listed company. No single shareholder controls the company. Danhassan &amp; Co. is a significant shareholder, represented on the Board by Femi Ayodeji.</p>
+      <div className="table-wrap"><table><caption className="sr-only">Major shareholders and holdings</caption>
+        <thead><tr><th scope="col">Shareholder</th><th scope="col">Holding</th></tr></thead>
+        <tbody>{shareholders.map(item => <tr key={item.name}><th scope="row">{item.name}</th>
+          <td>{item.holding.toFixed(1)}%</td></tr>)}</tbody>
+      </table></div>
     </section>
     <section className="container investor-link-list">
       {[

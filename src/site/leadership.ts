@@ -1,6 +1,5 @@
 export const portraitNames: Record<string, string> = {
-  'Anwar Alhassan': 'anwar',
-  'Ms. Nneka Lawal': 'naida',
+  'Ms. Nneka Lawal': 'nneka',
   'Samuel Esenbhalu': 'chide',
   'Femi Ayodeji': 'femi',
   'Dr. Zainab Audu-Nunghe': 'amina',
@@ -13,12 +12,12 @@ export const portraitNames: Record<string, string> = {
   'Mrs. Fatima Bello-Gwarzo': 'Gemini_Generated_Image_g5iabg5iabg5iabg',
   'Engr. Abdullahi Inuwa': 'babatunde',
   'Chinedu Eze': 'Gemini_Generated_Image_bhntzdbhntzdbhnt',
-  'Amina Diop': 'amina',
+  'Amina Diop': 'amina-diop',
   'Engr. Ibrahim Bature': 'Gemini_Generated_Image_750kon750kon750k',
   'Engr. Michael Okafor': 'ayomide',
   'Mr. Emeka C. Nwokolo': 'Gemini_Generated_Image_6nnb586nnb586nnb',
   'Aliyu Sani-Bako': 'Gemini_Generated_Image_ardxopardxopardx',
-  'Ms. Jennifer Nwana': 'Gemini_Generated_Image_8ra01z8ra01z8ra0',
+  'Ms. Jennifer Nwana': 'jennifer',
 };
 
 const profiles: Record<string, string[]> = {
@@ -26,24 +25,20 @@ const profiles: Record<string, string[]> = {
     'Nneka Lawal serves as Chief Financial Officer, overseeing financial reporting, treasury and capital planning.',
     'She works with operating company finance teams on funding priorities and financial performance.',
   ],
-  'Anwar Alhassan': [
-    'Anwar Alhassan has chaired the Board of Blacksand Plc since 2020. His non-executive remit covers board effectiveness, oversight of strategy and capital allocation, and accountability of the Group CEO.',
-    'He brings experience in infrastructure investment and long-term capital allocation to board deliberations.',
-  ],
   'Samuel Esenbhalu': [
-    'Samuel Esenbhalu has served as Group Chief Executive Officer since 2007, leading Blacksand’s transformation from a predominantly domestic energy producer into a dual-listed, integrated international energy company.',
+    'Samuel Esenbhalu has served as Chief Executive Officer since 2007, leading Blacksand’s transformation from a predominantly domestic energy producer into a dual-listed, integrated international energy company.',
     'He holds executive accountability for safe, reliable operations across upstream exploration and production, refining and petrochemicals, LNG and power infrastructure, and global trading and shipping.',
   ],
   'Femi Ayodeji': [
-    'Femi Ayodeji serves as a Non-Executive Director of Blacksand Plc. A senior executive at Danhassan & Co., he brings experience in capital allocation and portfolio finance.',
+    'Femi Ayodeji serves as a Non-Executive Director of Blacksand Plc, representing Danhassan & Co., a shareholder in the company, where he is a senior executive. He brings experience in capital allocation and portfolio finance.',
     'He contributes to board discussions on financial resilience, investment appraisal and long-term shareholder value.',
   ],
   'Dr. Zainab Audu-Nunghe': [
-    'Dr. Zainab Audu-Nunghe serves as Lead Independent Director, acting as the principal point of alignment among independent directors on board effectiveness, executive succession, and shareholder protection.',
-    'She provides independent challenge on strategic capital decisions, stakeholder transparency, and matters requiring heightened governance scrutiny.',
+    'Dr. Zainab Audu-Nunghe has chaired the Board of Blacksand Plc since 2020, having previously served as Lead Independent Director. Her remit covers board effectiveness, oversight of strategy and capital allocation, and accountability of the CEO.',
+    'She provides independent challenge on strategic capital decisions, executive succession, stakeholder transparency, and matters requiring heightened governance scrutiny.',
   ],
   'Chief Akintiola Adetokunbo, OFR': [
-    'Chief Akintiola Adetokunbo, OFR, is an Independent Director with deep specialisation in corporate governance, institutional ethics, and regulatory frameworks across public-market enterprises.',
+    'Chief Akintiola Adetokunbo, OFR, is Lead Independent Director, with deep specialisation in corporate governance, institutional ethics, and regulatory frameworks across public-market enterprises.',
     'He oversees board committee effectiveness, director fiduciary standards, and the continuous alignment of Blacksand’s governance charter with international best practice.',
   ],
   'Emmanuel Nduka': [
@@ -71,7 +66,7 @@ const profiles: Record<string, string[]> = {
     'She reinforces the alignment between long-term shareholder interests, prudent risk appetite, and disciplined execution across the group.',
   ],
   'Engr. Abdullahi Inuwa': [
-    'Engr. Abdullahi Inuwa is Group Chief Operating Officer, holding enterprise-wide responsibility for operational excellence, asset integrity, turnaround planning, and safe production delivery.',
+    'Engr. Abdullahi Inuwa is Chief Operating Officer, holding enterprise-wide responsibility for operational excellence, asset integrity, turnaround planning, and safe production delivery.',
     'He directs cross-business operational standards, engineering reliability programmes, and incident-prevention disciplines across upstream, refining, gas, and logistics assets.',
   ],
   'Chinedu Eze': [

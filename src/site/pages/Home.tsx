@@ -18,7 +18,7 @@ export default function Home() {
     </section>
     <section id="introduction" className="section container home-statement">
       <div><h2>Rooted in <em>Nigeria.</em></h2></div>
-      <div><p>Blacksand is a global energy company defining, gas, retail supply and shipping.</p><TextLink to="/company">About Blacksand</TextLink></div>
+      <div><p>Blacksand is a global energy company working across production, refining, gas, retail supply and shipping.</p><TextLink to="/company">About Blacksand</TextLink></div>
     </section>
     <section className="home-businesses container">
       <div className="plain-heading"><h2>The work we do</h2><TextLink to="/businesses">View the portfolio</TextLink></div>
@@ -28,7 +28,7 @@ export default function Home() {
       <Photo name="workers" />
       <div className="people-feature-copy">
         <h2>People &amp; <em>capability.</em></h2>
-        <p>Across more than 15 countries, our engineers, plant teams, traders and colleagues keep energy moving every day.</p>
+        <p>Across the 15 countries where we operate, our engineers, plant teams, traders and colleagues keep energy moving every day.</p>
         <TextLink to="/careers">Careers at Blacksand</TextLink>
       </div>
     </section>

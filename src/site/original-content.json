@@ -1,13 +1,13 @@
 {
   "board": [
     {
-      "name": "Anwar Alhassan",
+      "name": "Dr. Zainab Audu-Nunghe",
       "title": "Chairman",
-      "type": "Non-Independent"
+      "type": "Independent"
     },
     {
       "name": "Samuel Esenbhalu",
-      "title": "Group CEO & Executive Director",
+      "title": "CEO & Executive Director",
       "type": "Executive"
     },
     {
@@ -16,13 +16,8 @@
       "type": "Non-Independent"
     },
     {
-      "name": "Dr. Zainab Audu-Nunghe",
-      "title": "Lead Independent Director",
-      "type": "Independent"
-    },
-    {
       "name": "Chief Akintiola Adetokunbo, OFR",
-      "title": "Independent Director (Governance)",
+      "title": "Lead Independent Director (Governance)",
       "type": "Independent"
     },
     {
@@ -59,15 +54,15 @@
   "executives": [
     {
       "name": "Samuel Esenbhalu",
-      "title": "Group Chief Executive Officer"
+      "title": "Chief Executive Officer"
     },
     {
       "name": "Engr. Abdullahi Inuwa",
-      "title": "Group Chief Operating Officer"
+      "title": "Chief Operating Officer"
     },
     {
       "name": "Ms. Nneka Lawal",
-      "title": "Group Chief Financial Officer"
+      "title": "Chief Financial Officer"
     },
     {
       "name": "Chinedu Eze",
@@ -117,7 +112,7 @@
     {
       "year": "1991",
       "title": "Public listing & leadership succession",
-      "description": "Bashir Danladi appointed Group Chief Executive Officer as Blacksand Oil Company Plc listed on the Nigerian Stock Exchange."
+      "description": "Bashir Danladi appointed Chief Executive Officer as Blacksand Oil Company Plc listed on the Nigerian Stock Exchange."
     },
     {
       "year": "1995",
@@ -137,7 +132,7 @@
     {
       "year": "2007",
       "title": "Executive leadership transition",
-      "description": "Samuel Esenbhalu appointed Group Chief Executive Officer; Bashir Danladi transitioned to Chairman to guide long-term strategy."
+      "description": "Samuel Esenbhalu appointed Chief Executive Officer; Bashir Danladi transitioned to Chairman to guide long-term strategy."
     },
     {
       "year": "2012",
@@ -157,7 +152,7 @@
     {
       "year": "2020",
       "title": "New chairmanship & operational resilience",
-      "description": "Anwar Alhassan appointed Chairman during global market disruption, maintaining safe, uninterrupted energy supply across core assets."
+      "description": "Dr. Zainab Audu-Nunghe, previously Lead Independent Director, succeeded Bashir Danladi as Chairman during global market disruption, maintaining safe, uninterrupted energy supply across core assets."
     },
     {
       "year": "2023",

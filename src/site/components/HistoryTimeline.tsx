@@ -29,7 +29,7 @@ const eras = [
     start: 2020,
     end: 2024,
     title: 'Dual-listed energy corridors',
-    summary: 'With Anwar Alhassan as Chairman, Blacksand achieved a London secondary listing (LSE: BLSD), expanded West African gas infrastructure, and partnered with RIMCO Limited on marine logistics.',
+    summary: 'With Dr. Zainab Audu-Nunghe as Chairman, Blacksand achieved a London secondary listing (LSE: BLSD), expanded West African gas infrastructure, and partnered with RIMCO Limited on marine logistics.',
     markerY: 26,
   },
 ];

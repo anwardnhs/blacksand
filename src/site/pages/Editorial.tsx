@@ -29,7 +29,7 @@ export function Article() {
   return <>
     <PageIntro label={article.category} title={article.title} text={article.summary} />
     <div className="container">
-      <div className="article-byline"><span>Blacksand Editorial</span><span>{article.readTime}</span></div>
+      <div className="article-byline"><span>Blacksand Editorial</span><span>{article.date}</span><span>{article.readTime}</span></div>
       <Photo name={article.photo} className="page-banner" eager caption />
     </div>
     <article className="section container article-body">

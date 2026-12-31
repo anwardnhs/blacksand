@@ -31,7 +31,7 @@ export const imageUrl = (key: PhotoKey, width = 1920) => photos[key].local ? `/m
 export const facts = [
   { value: '1952', label: 'Year established in Kano' },
   { value: '4', label: 'Operating businesses' },
-  { value: '15+', label: 'Countries across our portfolio' },
+  { value: '15', label: 'Countries with operations' },
   { value: '685k', label: 'boe/d upstream production capacity' },
 ];
 // Illustrative figures for the fictional FY2026 reporting period.
@@ -53,6 +53,15 @@ export const financials = [
     usdValue: 'US$' + dollarFormat.format(item.usdBillions) + 'bn',
   };
 });
+export const shareholders = [
+  { name: 'Danhassan & Co.', holding: 16.5 },
+  { name: 'Ruwais Energy Investments', holding: 12.4 },
+  { name: 'Umar family holdings', holding: 9.8 },
+  { name: 'Nigerian institutional investors', holding: 21.3 },
+  { name: 'International institutional investors', holding: 24.6 },
+  { name: 'Retail and other shareholders', holding: 15.4 },
+];
+
 export const businesses: { slug: string; number: string; name: string; short: string; description: string; photo: PhotoKey; metric: string; metricLabel: string; assets: {name: string; location: string; detail: string}[]; paragraphs: string[] }[] = [
   {
     slug: 'upstream',
@@ -141,7 +150,7 @@ const milestoneDetails: Record<string, typeof original.milestones> = {
     { year: '1952', title: 'Founded in Kano', description: 'Fadil Umar established Blacksand Oil Company Limited in Kano, building a regional petroleum distribution and transport network.' },
   ],
   '1991': [
-    { year: '1991', title: 'Leadership under Bashir Danladi', description: 'Bashir Danladi was appointed Group Chief Executive Officer, steering the company’s modernisation and entry into capital markets.' },
+    { year: '1991', title: 'Leadership under Bashir Danladi', description: 'Bashir Danladi was appointed Chief Executive Officer, steering the company’s modernisation and entry into capital markets.' },
     { year: '1991', title: 'Nigerian Stock Exchange listing', description: 'Blacksand Oil Company Plc completed its inaugural listing on the Nigerian Stock Exchange, institutionalising public ownership and governance.' },
   ],
   '2004': [
@@ -149,7 +158,8 @@ const milestoneDetails: Record<string, typeof original.milestones> = {
     { year: '2004', title: 'Blacksand LNG incorporated', description: 'The group incorporated Blacksand LNG Ltd., positioning natural gas and liquefaction as core pillars of long-term energy growth.' },
   ],
   '2020': [
-    { year: '2020', title: 'Anwar Alhassan appointed Chairman', description: 'Anwar Alhassan assumed the chairmanship during unprecedented global disruption, keeping operations safe and the company financially steady.' },
+    { year: '2020', title: 'Dr. Zainab Audu-Nunghe appointed Chairman', description: 'Dr. Zainab Audu-Nunghe, previously Lead Independent Director, succeeded Bashir Danladi as Chairman during unprecedented global disruption, keeping operations safe and the company financially steady.' },
+    { year: '2020', title: 'Shareholder representation on the Board', description: 'Femi Ayodeji joined the Board as a Non-Executive Director representing Danhassan & Co., a shareholder in the company.' },
   ],
   '2023': [
     { year: '2023', title: 'London secondary listing', description: 'Achieved a landmark secondary listing on the London Stock Exchange (LSE: BLSD), broadening institutional investor access and disclosure rigour.' },
@@ -187,7 +197,7 @@ export const priorities: {slug:string; number:string; title:string; description:
     description:'Creating enduring shared value through local content development, skilled employment, education, and transparent host-community engagement.',
     photo:'wind',
     items:[
-      {title:'Local content & enterprise',body:'We prioritise indigenous engineering capability, competitive local supplier development, and technical apprenticeships—strengthening domestic industrial ecosystems wherever we operate.'},
+      {title:'Local content & enterprise',body:'We prioritise indigenous engineering capability, competitive local supplier development, and technical apprenticeships, strengthening domestic industrial ecosystems wherever we operate.'},
       {title:'Education, health & infrastructure',body:'Community investment programmes are co-designed with local institutions and traditional leaders, focusing on durable access to primary healthcare, STEM education, clean water, and reliable community infrastructure.'},
       {title:'Grievance & accountability',body:'Structured consultation forums and accessible, non-retaliatory grievance mechanisms ensure communities can raise concerns throughout project lifecycles with documented follow-through and transparent resolution.'},
     ],
@@ -200,13 +210,13 @@ export const priorities: {slug:string; number:string; title:string; description:
     photo:'refinery',
     items:[
       {title:'Process safety & asset integrity',body:'Major-accident hazard prevention rests on layered engineering barriers, preventive maintenance, rigorous management-of-change protocols, and transparent learning from every near-miss and operating incident.'},
-      {title:'Stop-work authority',body:'Every employee and contractor—regardless of role or seniority—holds both the right and the duty to pause work immediately whenever conditions appear unsafe, without fear of reprisal.'},
+      {title:'Stop-work authority',body:'Every employee and contractor, regardless of role or seniority, holds both the right and the duty to pause work immediately whenever conditions appear unsafe, without fear of reprisal.'},
       {title:'Emergency readiness',body:'Dedicated response teams conduct regular full-scale drills, marine-containment exercises, and multi-agency coordination simulations to maintain constant readiness across offshore, refining, and transport corridors.'},
     ],
   },
 ];
 
-export const articles: {slug:string;category:string;title:string;summary:string;photo:PhotoKey;readTime:string;sections:{heading:string;text:string}[]}[] = [
+export const articles: {slug:string;category:string;title:string;summary:string;photo:PhotoKey;readTime:string;date:string;sections:{heading:string;text:string}[]}[] = [
   {
     slug:'a-connected-energy-business',
     category:'Energy',
@@ -214,6 +224,7 @@ export const articles: {slug:string;category:string;title:string;summary:string;
     summary:'Follow a barrel from the fields and plants where it is produced to the customers and markets it reaches.',
     photo:'refinery',
     readTime:'5 min read',
+    date:'12 November 2026',
     sections:[
       {heading:'From subsurface to forecourt',text:'A change in one part of the energy market can affect production, fuel prices and shipping. Blacksand’s businesses work across those stages: oil from fields in Nigeria and Angola can supply refineries in Nigeria, the UAE and Morocco, while Blacksand Flow delivers fuel and lubricants to stations, fleets and businesses. Together, the refineries have capacity of 655,000 barrels a day.'},
       {heading:'Natural gas as a catalyst for growth',text:'At Okoloba in Nigeria, the LNG terminal can process 6.4 million tonnes of gas a year for export. In Ghana, WestGas moves gas through regional pipelines. Teams focus on safe, reliable supply and on finding and fixing leaks.'},
@@ -227,6 +238,7 @@ export const articles: {slug:string;category:string;title:string;summary:string;
     summary:'What we do to protect workers, reduce our impact and work well with nearby communities.',
     photo:'forest',
     readTime:'5 min read',
+    date:'28 October 2026',
     sections:[
       {heading:'Safety as an operational licence',text:'A safe site starts with well-maintained equipment, clear procedures and people who can stop work when something is wrong. Employees and contractors are expected to raise concerns, and safety performance is reviewed by company leaders and the Board.'},
       {heading:'Emissions, water, and local ecosystems',text:'At each site, teams look for practical ways to use less energy and water, detect and repair gas leaks, and reduce routine flaring. Environmental reviews help identify local risks before projects move ahead.'},
@@ -240,10 +252,11 @@ export const articles: {slug:string;category:string;title:string;summary:string;
     summary:'From a fuel business founded in Kano to a company serving markets around the world.',
     photo:'shipping',
     readTime:'6 min read',
+    date:'9 September 2026',
     sections:[
       {heading:'The early years in Kano',text:'Fadil Umar founded Blacksand Oil Company Limited in Kano in 1952 to move fuel reliably across northern Nigeria. The company later opened a storage terminal in Kaduna in 1982 and entered oil exploration in the Niger Delta in 1978.'},
       {heading:'New fields and a public listing',text:'Blacksand listed on the Nigerian Stock Exchange in 1991, during Bashir Danladi’s leadership. Four years later, it made the Okiri Deep discovery. In 2004, it opened a trading office in Dubai and established Blacksand LNG. The first phase of the Port Harcourt Petrochemical Complex followed in 2005.'},
-      {heading:'Blacksand expands beyond Nigeria',text:'Under Group CEO Samuel Esenbhalu and Chairman Anwar Alhassan, Blacksand expanded into Angola in 2012, completed its Fujairah refining complex in 2017 and acquired a controlling interest in WestGas Infrastructure Ghana in 2023. That year, the company also listed on the London Stock Exchange (LSE: BLSD), adding to its Nigerian listing.'},
+      {heading:'Blacksand expands beyond Nigeria',text:'Under CEO Samuel Esenbhalu, with Bashir Danladi as Chairman, Blacksand expanded into Angola in 2012 and completed its Fujairah refining complex in 2017. Dr. Zainab Audu-Nunghe became Chairman in 2020, and in 2023 the company acquired a controlling interest in WestGas Infrastructure Ghana. That year, the company also listed on the London Stock Exchange (LSE: BLSD), adding to its Nigerian listing.'},
     ],
   },
 ];
