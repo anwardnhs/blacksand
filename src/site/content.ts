@@ -32,7 +32,7 @@ export const facts = [
   { value: '1952', label: 'Year established in Kano' },
   { value: '4', label: 'Operating businesses' },
   { value: '15', label: 'Countries with operations' },
-  { value: '685k', label: 'boe/d upstream production capacity' },
+  { value: '230k', label: 'boe/d upstream production capacity' },
 ];
 // Illustrative figures for the fictional FY2026 reporting period.
 export const financialYear = 2026;
@@ -40,10 +40,10 @@ export const nairaPerUsd = 1500;
 const nairaFormat = new Intl.NumberFormat('en-NG', { maximumFractionDigits: 2 });
 const dollarFormat = new Intl.NumberFormat('en-US', { maximumFractionDigits: 1 });
 export const financials = [
-  { label: 'Revenue', usdBillions: 58.4 },
-  { label: 'EBITDA', usdBillions: 14.5 },
-  { label: 'Net income', usdBillions: 6.5 },
-  { label: 'Total assets', usdBillions: 128.7 },
+  { label: 'Revenue', usdBillions: 19.2 },
+  { label: 'EBITDA', usdBillions: 4.8 },
+  { label: 'Net income', usdBillions: 2.2 },
+  { label: 'Total assets', usdBillions: 43.6 },
 ].map(item => {
   const nairaTrillions = item.usdBillions * nairaPerUsd / 1000;
   return {
@@ -70,14 +70,14 @@ export const businesses: { slug: string; number: string; name: string; short: st
     short: 'Oil & gas production',
     description: 'Oil and gas production from onshore and offshore fields in Nigeria, Angola, Egypt, Oman and Ghana.',
     photo: 'offshore',
-    metric: '685,000',
+    metric: '230,000',
     metricLabel: 'boe/d portfolio production capacity',
     assets: [
-      { name: 'Niger Delta onshore & swamp fields', location: 'Nigeria', detail: '195,000 boe/d · Core operating hub' },
-      { name: 'Angola deepwater offshore blocks', location: 'Angola', detail: '210,000 boe/d · Deepwater growth' },
-      { name: 'Western Desert producing concessions', location: 'Egypt', detail: '155,000 boe/d · Onshore oil & gas' },
-      { name: 'Gas condensate joint venture', location: 'Oman', detail: '80,000 boe/d · Strategic JV' },
-      { name: 'Jubilee field participating interest', location: 'Ghana', detail: '45,000 boe/d · Offshore producing asset' },
+      { name: 'Niger Delta onshore & swamp fields', location: 'Nigeria', detail: '65,000 boe/d · Core operating hub' },
+      { name: 'Angola deepwater offshore blocks', location: 'Angola', detail: '70,000 boe/d · Deepwater growth' },
+      { name: 'Western Desert producing concessions', location: 'Egypt', detail: '50,000 boe/d · Onshore oil & gas' },
+      { name: 'Gas condensate joint venture', location: 'Oman', detail: '30,000 boe/d · Strategic JV' },
+      { name: 'Jubilee field participating interest', location: 'Ghana', detail: '15,000 boe/d · Offshore producing asset' },
     ],
     paragraphs: [
       'BEPCO produces oil and gas from fields in five countries. The portfolio includes established onshore fields, deepwater projects and a gas-condensate venture. Teams work to keep production steady and extend the life of each field.',
@@ -91,12 +91,12 @@ export const businesses: { slug: string; number: string; name: string; short: st
     short: 'Refining & fuel supply',
     description: 'Refineries and petrochemical plants in Nigeria, the UAE and Morocco, with products supplied to businesses and service stations through Blacksand Flow Limited.',
     photo: 'refinery',
-    metric: '655,000',
+    metric: '220,000',
     metricLabel: 'barrels per day refining capacity',
     assets: [
-      { name: 'Blacksand Petrochemical Complex', location: 'Port Harcourt, Nigeria', detail: '350,000 bpd · Refining & petrochemicals' },
-      { name: 'Blacksand Fujairah Refining', location: 'Fujairah, UAE', detail: '200,000 bpd · Export-oriented complex' },
-      { name: 'Maghreb Petro-Refining', location: 'Morocco', detail: '105,000 bpd · Regional fuel supply' },
+      { name: 'Blacksand Petrochemical Complex', location: 'Port Harcourt, Nigeria', detail: '120,000 bpd · Refining & petrochemicals' },
+      { name: 'Blacksand Fujairah Refining', location: 'Fujairah, UAE', detail: '65,000 bpd · Export-oriented complex' },
+      { name: 'Maghreb Petro-Refining', location: 'Morocco', detail: '35,000 bpd · Regional fuel supply' },
       { name: 'Blacksand Flow Limited', location: 'Nigeria & regional markets', detail: 'Retail stations, commercial fuels & lubricants' },
     ],
     paragraphs: [
@@ -111,10 +111,10 @@ export const businesses: { slug: string; number: string; name: string; short: st
     short: 'Gas, LNG & power',
     description: 'Liquefied natural gas exports from Nigeria and gas networks serving customers in West Africa.',
     photo: 'lng',
-    metric: '6.4',
+    metric: '2.1',
     metricLabel: 'million tonnes annual LNG capacity',
     assets: [
-      { name: 'Okoloba LNG export terminal', location: 'Nigeria', detail: '6.4 MTPA · LNG processing capacity' },
+      { name: 'Okoloba LNG export terminal', location: 'Nigeria', detail: '2.1 MTPA · LNG processing capacity' },
       { name: 'WestGas infrastructure network', location: 'Ghana', detail: 'Regional transmission & distribution' },
     ],
     paragraphs: [
@@ -129,16 +129,16 @@ export const businesses: { slug: string; number: string; name: string; short: st
     short: 'Trading & shipping',
     description: 'Trading and shipping crude oil, fuels and LNG between producing countries and customers around the world.',
     photo: 'shipping',
-    metric: '18',
+    metric: '6',
     metricLabel: 'vessels in the fleet',
     assets: [
       { name: 'Blacksand Global Trading FZE', location: 'Dubai, UAE', detail: 'Global crude, products & LNG desk' },
       { name: 'Finance & commercial office', location: 'London, UK', detail: 'Capital markets & risk management' },
-      { name: 'Marine logistics & chartering network', location: 'International', detail: '18-vessel portfolio & sea-lane delivery' },
+      { name: 'Marine logistics & chartering network', location: 'International', detail: '6-vessel portfolio & sea-lane delivery' },
     ],
     paragraphs: [
       'Blacksand Global Trading arranges the sale and delivery of crude oil, fuels, petrochemicals and LNG. From Dubai, with colleagues in London and Singapore, the team connects production with refineries, utilities and other customers.',
-      'An 18-vessel fleet and a partnership with RIMCO Limited help move cargoes and plan deliveries. The trading team works closely with production and refining colleagues as shipping and market conditions change.',
+      'A 6-vessel fleet and a partnership with RIMCO Limited help move cargoes and plan deliveries. The trading team works closely with production and refining colleagues as shipping and market conditions change.',
     ],
   },
 ];
@@ -226,9 +226,9 @@ export const articles: {slug:string;category:string;title:string;summary:string;
     readTime:'5 min read',
     date:'12 November 2026',
     sections:[
-      {heading:'From subsurface to forecourt',text:'A change in one part of the energy market can affect production, fuel prices and shipping. Blacksand’s businesses work across those stages: oil from fields in Nigeria and Angola can supply refineries in Nigeria, the UAE and Morocco, while Blacksand Flow delivers fuel and lubricants to stations, fleets and businesses. Together, the refineries have capacity of 655,000 barrels a day.'},
-      {heading:'Natural gas as a catalyst for growth',text:'At Okoloba in Nigeria, the LNG terminal can process 6.4 million tonnes of gas a year for export. In Ghana, WestGas moves gas through regional pipelines. Teams focus on safe, reliable supply and on finding and fixing leaks.'},
-      {heading:'Moving energy to customers',text:'Blacksand Global Trading arranges cargoes of crude oil, refined products and LNG for customers around the world. Its teams work from Dubai, London and Singapore, with an 18-vessel fleet supporting deliveries.'},
+      {heading:'From subsurface to forecourt',text:'A change in one part of the energy market can affect production, fuel prices and shipping. Blacksand’s businesses work across those stages: oil from fields in Nigeria and Angola can supply refineries in Nigeria, the UAE and Morocco, while Blacksand Flow delivers fuel and lubricants to stations, fleets and businesses. Together, the refineries have capacity of 220,000 barrels a day.'},
+      {heading:'Natural gas as a catalyst for growth',text:'At Okoloba in Nigeria, the LNG terminal can process 2.1 million tonnes of gas a year for export. In Ghana, WestGas moves gas through regional pipelines. Teams focus on safe, reliable supply and on finding and fixing leaks.'},
+      {heading:'Moving energy to customers',text:'Blacksand Global Trading arranges cargoes of crude oil, refined products and LNG for customers around the world. Its teams work from Dubai, London and Singapore, with a 6-vessel fleet supporting deliveries.'},
     ],
   },
   {

@@ -22,7 +22,7 @@ const eras = [
     start: 2012,
     end: 2019,
     title: 'Continental & global scale',
-    summary: 'Major investments in Angola deepwater production and the US$6.0 billion Fujairah refining complex culminated in adopting the Blacksand Plc identity.',
+    summary: 'Major investments in Angola deepwater production and the US$2.0 billion Fujairah refining complex culminated in adopting the Blacksand Plc identity.',
     markerY: 39,
   },
   {
