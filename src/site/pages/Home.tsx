@@ -8,7 +8,7 @@ export default function Home() {
       <Photo name="refinery" eager className="hero-photo" />
       <div className="hero-shade" />
       <div className="hero-content container">
-        <h1>From reservoir<br />to <em>global market.</em></h1>
+        <h1>Oil, gas and<br />energy supply.</h1>
         <div className="hero-bottom">
           <p>From producing oil and gas to getting fuel to customers, we work across the energy business in Nigeria and around the world.</p>
           <Link className="hero-cta" to="/businesses">Explore our portfolio <span className="round-arrow"><ArrowUpRight size={24} /></span></Link>
@@ -41,7 +41,7 @@ export default function Home() {
     </section>
     <section className="home-investors">
       <div className="container investor-banner">
-        <div><h2>Built for the <em>long term.</em></h2><p>A clear view of our results, the choices behind them and the risks we manage for the long term.</p></div>
+        <div><h2>Investor information</h2><p>Results, financial reports and the risks and responsibilities associated with the business.</p></div>
         <TextLink to="/investors">Investor relations</TextLink>
       </div>
     </section>

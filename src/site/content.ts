@@ -158,7 +158,7 @@ const milestoneDetails: Record<string, typeof original.milestones> = {
     { year: '2004', title: 'Blacksand LNG incorporated', description: 'The group incorporated Blacksand LNG Ltd., positioning natural gas and liquefaction as core pillars of long-term energy growth.' },
   ],
   '2020': [
-    { year: '2020', title: 'Dr. Zainab Audu-Nunghe appointed Chairman', description: 'Dr. Zainab Audu-Nunghe, previously Lead Independent Director, succeeded Bashir Danladi as Chairman during unprecedented global disruption, keeping operations safe and the company financially steady.' },
+    { year: '2020', title: 'Dr. Zainab Audu-Nunghe appointed Chair', description: 'Dr. Zainab Audu-Nunghe, previously Lead Independent Director, succeeded Bashir Danladi as Chair, keeping operations safe and the company financially steady.' },
     { year: '2020', title: 'Shareholder representation on the Board', description: 'Femi Ayodeji joined the Board as a Non-Executive Director representing Danhassan & Co., a shareholder in the company.' },
   ],
   '2023': [
@@ -256,7 +256,7 @@ export const articles: {slug:string;category:string;title:string;summary:string;
     sections:[
       {heading:'The early years in Kano',text:'Fadil Umar founded Blacksand Oil Company Limited in Kano in 1952 to move fuel reliably across northern Nigeria. The company later opened a storage terminal in Kaduna in 1982 and entered oil exploration in the Niger Delta in 1978.'},
       {heading:'New fields and a public listing',text:'Blacksand listed on the Nigerian Stock Exchange in 1991, during Bashir Danladi’s leadership. Four years later, it made the Okiri Deep discovery. In 2004, it opened a trading office in Dubai and established Blacksand LNG. The first phase of the Port Harcourt Petrochemical Complex followed in 2005.'},
-      {heading:'Blacksand expands beyond Nigeria',text:'Under CEO Samuel Esenbhalu, with Bashir Danladi as Chairman, Blacksand expanded into Angola in 2012 and completed its Fujairah refining complex in 2017. Dr. Zainab Audu-Nunghe became Chairman in 2020, and in 2023 the company acquired a controlling interest in WestGas Infrastructure Ghana. That year, the company also listed on the London Stock Exchange (LSE: BLSD), adding to its Nigerian listing.'},
+      {heading:'Blacksand expands beyond Nigeria',text:'Under CEO Samuel Esenbhalu, with Bashir Danladi as Chairman, Blacksand expanded into Angola in 2012 and completed its Fujairah refining complex in 2017. Dr. Zainab Audu-Nunghe became Chair in 2020, and in 2023 the company acquired a controlling interest in WestGas Infrastructure Ghana. That year, the company also listed on the London Stock Exchange (LSE: BLSD), adding to its Nigerian listing.'},
     ],
   },
 ];

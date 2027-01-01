@@ -30,12 +30,12 @@ const profiles: Record<string, string[]> = {
     'He holds executive accountability for safe, reliable operations across upstream exploration and production, refining and petrochemicals, LNG and power infrastructure, and global trading and shipping.',
   ],
   'Femi Ayodeji': [
-    'Femi Ayodeji serves as a Non-Executive Director of Blacksand Plc, representing Danhassan & Co., a shareholder in the company, where he is a senior executive. He brings experience in capital allocation and portfolio finance.',
-    'He contributes to board discussions on financial resilience, investment appraisal and long-term shareholder value.',
+    'Femi Ayodeji is a Non-Executive Director of Blacksand Plc and represents Danhassan & Co., a significant shareholder.',
+    'He has experience in finance, investment appraisal and capital allocation. His responsibilities include board oversight of financial performance and major investment decisions.',
   ],
   'Dr. Zainab Audu-Nunghe': [
-    'Dr. Zainab Audu-Nunghe has chaired the Board of Blacksand Plc since 2020, having previously served as Lead Independent Director. Her remit covers board effectiveness, oversight of strategy and capital allocation, and accountability of the CEO.',
-    'She provides independent challenge on strategic capital decisions, executive succession, stakeholder transparency, and matters requiring heightened governance scrutiny.',
+    'Dr. Zainab Audu-Nunghe has been Chair of the Board of Blacksand Plc since 2020. She previously served as Lead Independent Director.',
+    'As Chair, she leads the board, sets meeting priorities and oversees board evaluation, succession planning, strategy and the performance of the Chief Executive Officer.',
   ],
   'Chief Akintiola Adetokunbo, OFR': [
     'Chief Akintiola Adetokunbo, OFR, is Lead Independent Director, with deep specialisation in corporate governance, institutional ethics, and regulatory frameworks across public-market enterprises.',
